@@ -1,7 +1,7 @@
 /* Service worker — News Informatique
    IMPORTANT : incrémenter VERSION à chaque mise à jour du contenu
    (l'agent quotidien s'en charge). */
-const VERSION = '2026-S48-auto20261128T1558';
+const VERSION = '2026-S49-auto20261202T0401';
 const CACHE = 'news-info-' + VERSION;
 
 const PRECACHE = [
