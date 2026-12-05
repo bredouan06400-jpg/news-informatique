@@ -1,12 +1,12 @@
 {
  "edition": "2026-S49",
- "updated": "2026-12-05T13:42:06+00:00",
+ "updated": "2026-12-05T13:43:17+00:00",
  "sources": [
   "Cowcotland",
+  "Hardware & Co",
   "Tom's Hardware FR",
   "Les Numériques",
   "Clubic",
-  "01net",
   "Frandroid",
   "Tom's Hardware",
   "TechPowerUp",
@@ -192,6 +192,18 @@
    "tr": true
   },
   {
+   "id": "7627016f3a2b80e0",
+   "title": "Intel vient-il de troller NVIDIA, en lançant une carte graphique \"Super\" ?",
+   "link": "https://hardwareand.co/actualites/breves/intel-vient-il-de-troller-nvidia-en-lancant-une-carte-graphique-super",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-04T21:35:38+00:00",
+   "summary": "Cela y ressemble beaucoup en tout cas, à un bon gros troll. Alors qu'Intel n'avait jusqu'à présent jamais utilisé le suffixe \"Super\" sur aucune de ses cartes graphiques, voilà que la firme vient de décider de lancer la Arc Pro…",
+   "image": "https://hardwareand.co/images/thumb/barre-de-faire-super_thumb.webp",
+   "cat": "marche",
+   "rumor": false
+  },
+  {
    "id": "d457c1c6b88cced8",
    "title": "Les processeurs Intel Nova Lake ne nécessiteront pas de nouveau refroidisseur de processeur",
    "link": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
@@ -307,6 +319,18 @@
    "orig_title": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
    "orig_summary": "Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...",
    "tr": true
+  },
+  {
+   "id": "8279c865405e837f",
+   "title": "Business de la DRAM Q3 2026 : les soirées \"résultats du trimestre\" ont encore dû être bien arrosées !",
+   "link": "https://hardwareand.co/actualites/breves/business-de-la-dram-q3-2026-les-soirees-resultats-du-trimestre-ont-encore-du-etre-bien-arrosees",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-04T18:53:28+00:00",
+   "summary": "Nous vous présentions hier soir les chiffres d'affaires du 3e trimestre 2026 concernant le business de la NAND, place maintenant à ceux de la DRAM ! Nous les devons là aussi à TrendForce, et regardons tout de suite ce que cela…",
+   "image": "https://hardwareand.co/images/thumb/the-office-fete-poupee_thumb.webp",
+   "cat": "memoire",
+   "rumor": false
   },
   {
    "id": "da4d7ce9503df661",
@@ -511,7 +535,7 @@
    "lang": "fr",
    "date": "2026-12-04T11:00:00+00:00",
    "summary": "AMD allume un feu comme la news de ce matin avec Mark Papermaster, et essaye de l'éteindre avec Jack Huynh. Ce dernier a répondu favorablement à une interview dont il est ressorti divers éléments intéressants. Avant de vous excite…",
-   "image": null,
+   "image": "https://hardwareand.co/images/thumb/amd-radeon-logo_thumb.webp",
    "cat": "marche",
    "rumor": false
   },
@@ -693,6 +717,18 @@
    "tr": true
   },
   {
+   "id": "b578c3e62c31ce1a",
+   "title": "Mark Papermaster d'AMD fait sa Lisa Su : miam les datacenters, les mouchoirs pour les autres !",
+   "link": "https://hardwareand.co/actualites/breves/mark-papermaster-damd-fait-sa-lisa-su-miam-les-datacenters-les-mouchoirs-pour-les-autres",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-04T07:01:20+00:00",
+   "summary": "On le disait, la com chez AMD est quand même compliquée. L'impression donnée, c'est qu'il y a ceux qui parlent aux investisseurs, et ceux qui essayent d'éteindre les incendies vis-à-vis des joueurs. Il y a quelques semaines, AMD,…",
+   "image": "https://hardwareand.co/images/thumb/amd-epyc-logo_thumb.webp",
+   "cat": "marche",
+   "rumor": false
+  },
+  {
    "id": "9ad750285d4654fd",
    "title": "YMTC s'apprête à surpasser SK hynix dans la production NAND d'ici la fin de 2027",
    "link": "https://www.techpowerup.com/355474/ymtc-set-to-surpass-sk-hynix-in-nand-production-by-the-end-of-2027",
@@ -858,6 +894,18 @@
    "tr": true
   },
   {
+   "id": "111c0400ebd1dd80",
+   "title": "Business de la NAND Q3 2026 : ça se calme, mais encore +25 % tout de même !",
+   "link": "https://hardwareand.co/actualites/breves/business-de-la-nand-q3-2026-ca-se-calme-mais-encore-25-tout-de-meme",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-03T18:31:48+00:00",
+   "summary": "Au mois d'aout, nous vous présentions les chiffres vertigineux du business de la NAND pour le second trimestre 2026. Le chiffre d'affaires global était en hausse de 77 % par rapport au Q1 2026, qui était lui-même en progression…",
+   "image": "https://hardwareand.co/images/thumb/jon-hamm-meme_thumb.webp",
+   "cat": "memoire",
+   "rumor": false
+  },
+  {
    "id": "0cabad5304ba15a1",
    "title": "Revisite d'AMD Ryzen AI Max+ Strix Halo pour fin 2026 avec le HP ZBook Ultra G1a",
    "link": "https://www.phoronix.com/review/hp-zbook-ultra-g1a-2026",
@@ -886,6 +934,18 @@
    "orig_title": "Fornite on Linux Now in Beta, Steam Deck Still Not Supported but \"Ball Is in Valve's Court\"",
    "orig_summary": "After revealing plans to bring Fortnite to Linux and later releasing the EAC for Linux v2 requirements and compatibility, Epic Games has officially announced in a blog post that Fortnite is playable on Linux using the Proton…",
    "tr": true
+  },
+  {
+   "id": "2552c219b777daad",
+   "title": "ASUS et GIGABYTE dévoilent des cartes mères Z990 prêtes pour le futur Nova Lake-S à 52 cœurs et 288 Mo de L3",
+   "link": "https://hardwareand.co/actualites/breves/asus-et-gigabyte-devoilent-des-cartes-meres-z990-pretes-pour-le-futur-nova-lake-s-a-52-coeurs-et-288-mo-de-l3",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-03T16:09:20+00:00",
+   "summary": "Il y a deux petits jours, Thibaut vous présentait un teasing de MSI concernant sa future carte mère Z990 TOMAHAWK WIFI7. ASUS et GIGABYTE semblent avoir décidé d'en faire de même, en publiant chacun une petite vidéo pour mettre…",
+   "image": "https://hardwareand.co/images/thumb/gigabyte-z990-aorus-master-duox-teasing_thumb.webp",
+   "cat": "cpu",
+   "rumor": false
   },
   {
    "id": "d94f1ee9c6559c29",
@@ -1050,6 +1110,18 @@
    "tr": true
   },
   {
+   "id": "96d6d2cb42925bbd",
+   "title": "Enfin des potins Zen 6 !",
+   "link": "https://hardwareand.co/actualites/breves/enfin-des-potins-zen-6",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-03T11:04:47+00:00",
+   "summary": "Ces derniers jours ont été massivement occupés par les rumeurs et autres teasings au sujet de Nova Lake et des cartes mères associées. Tous ces éléments sont en faveur d'un lancement qui serait prévu fin février, mais cela…",
+   "image": "https://hardwareand.co/images/thumb/amd-zen6-pbo-nitro-1usmus_thumb.webp",
+   "cat": "cpu",
+   "rumor": false
+  },
+  {
    "id": "4fc404ea8e9bd128",
    "title": "Présentation des cartes mères de jeu ASUS ROG Maximus Z990 Hero et ROG Strix Z990-E",
    "link": "https://www.techpowerup.com/355441/asus-rog-maximus-z990-hero-and-rog-strix-z990-e-gaming-motherboards-teased",
@@ -1078,6 +1150,30 @@
    "orig_title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
    "orig_summary": "New open-source Linux Nvidia driver unlocks hidden performance and features, including a 26% VRAM bandwidth boost on Tesla V100 cards, inter-card comms, and full telemetry",
    "tr": true
+  },
+  {
+   "id": "738a6a9a7906f1c3",
+   "title": "Les deux gros CPU Nova Lake à deux tuiles ont un nom (pas officiel) !",
+   "link": "https://hardwareand.co/actualites/breves/les-deux-gros-cpu-nova-lake-a-deux-tuiles-ont-un-nom-pas-officiel",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-03T08:58:52+00:00",
+   "summary": "Si vous avez suivi les infos, ou à défaut les rumeurs, il se trame un lancement étagé des CPU Nova Lake. Et ce dès la fin de février qui devrait marquer le début des hostilités / festivités (rayez la mention que votre cœur vous…",
+   "image": "https://hardwareand.co/images/thumb/wafer-chips_thumb.webp",
+   "cat": "cpu",
+   "rumor": false
+  },
+  {
+   "id": "6a1988e0820e4f2b",
+   "title": "NVIDIA lance un pilote qui ne résout pas la récidive du bug d'écriture",
+   "link": "https://hardwareand.co/actualites/breves/nvidia-lance-un-pilote-qui-ne-resout-pas-la-recidive-du-bug-decriture",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-03T06:49:14+00:00",
+   "summary": "NVIDIA a déployé ses pilotes GeForce Game Ready 621.47 WHQL. Ils apportent le meilleur support possible pour Path of Exile 2, Rayman Legends Untold et Assetto Corsa EVO. Notez que ce dernier est encore en accès anticipé presque…",
+   "image": "https://hardwareand.co/images/thumb/assetto-corsa-evo_thumb.webp",
+   "cat": "logiciel",
+   "rumor": false
   },
   {
    "id": "e4c81acc29366373",
@@ -1335,6 +1431,18 @@
    "tr": true
   },
   {
+   "id": "508465b0a02fe888",
+   "title": "La gamme AMD Ryzen 8000 AM5 s'enrichit de 7 nouveaux modèles à l'intérêt, comment dire...",
+   "link": "https://hardwareand.co/actualites/breves/la-gamme-amd-ryzen-8000-am5-senrichit-de-7-nouveaux-modeles-a-linteret-comment-dire",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-02T11:53:26+00:00",
+   "summary": "AMD qui continue au fil des années à ajouter de nouvelles références à son catalogue, même sur des architectures qui ne sont plus de dernière génération, pourquoi pas, et même tant mieux si cela apporte quelque chose de plus au…",
+   "image": "https://hardwareand.co/images/thumb/inconnus-secte-skippy_thumb.webp",
+   "cat": "cpu",
+   "rumor": false
+  },
+  {
    "id": "638ae89c31e37636",
    "title": "La déclaration de cinq pages de Jensen Huang met en lumière les prochaines étapes de Nvidia dans la course à l'IA",
    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant",
@@ -1440,6 +1548,18 @@
    "tr": true
   },
   {
+   "id": "58a93231dd5bdd87",
+   "title": "Intel confirme partiellement les fuites des derniers jours sur Nova Lake",
+   "link": "https://hardwareand.co/actualites/breves/intel-confirme-partiellement-les-fuites-des-derniers-jours-sur-nova-lake",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-02T10:16:40+00:00",
+   "summary": "Intel n'a encore rien dit sur Nova Lake, de manière officielle s'entend. Ces derniers jours, on a eu droit à 3 éléments qui laissaient clairement penser, voire conclure, que le lancement de la prochaine plateforme interviendrait…",
+   "image": "https://hardwareand.co/images/thumb/intel-core-logo_thumb.webp",
+   "cat": "cpu",
+   "rumor": true
+  },
+  {
    "id": "9904cf415a3b0bfb",
    "title": "AMD mise encore sur Zen 4 avec ces Ryzen 8000 pour PC de bureau",
    "link": "https://www.tomshardware.fr/amd-mise-encore-sur-zen-4-avec-ces-ryzen-8000-pour-pc-de-bureau/",
@@ -1495,6 +1615,18 @@
    "orig_title": "NVIDIA RTX Spark Desktops Don't Have to be NUC-sized, Can be Larger",
    "orig_summary": "NVIDIA RTX Spark desktops don't have to be mini PCs. The company's big bet on local AI, the RTX Spark, is a client-segment processor based on the 3 nm \"GB10\" silicon that combines a 20-core Grace CPU with a powerful Blackwell…",
    "tr": true
+  },
+  {
+   "id": "db6fe9d588826e96",
+   "title": "Intel annonce de nouveaux radbox pour ses Raptor Lake Refresh, et prépare le terrain pour Raptor Lake Next ?",
+   "link": "https://hardwareand.co/actualites/breves/intel-annonce-de-nouveaux-radbox-pour-ses-raptor-lake-refresh-et-prepare-le-terrain-pour-raptor-lake-next",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-01T19:09:45+00:00",
+   "summary": "En janvier 2025, nous vous présentions sur H&Co les nouveau refroidisseurs CPU fournis dans certaines versions boites des processeurs Intel : les Laminar RM2 et RH2. En janvier 2027, Intel vient de l'annoncer officiellement,…",
+   "image": "https://hardwareand.co/images/thumb/intel-laminar-rm3-rh3-changements_thumb.webp",
+   "cat": "marche",
+   "rumor": false
   },
   {
    "id": "69a5e89d5e7c95d2",
@@ -1585,6 +1717,18 @@
    "orig_title": "Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale",
    "orig_summary": "AMD and Waymo today announced a multiyear strategic partnership to support Waymo's autonomous driving compute platform. Under the agreement, Waymo has selected AMD embedded computing technologies, including x86 processors, to…",
    "tr": true
+  },
+  {
+   "id": "2b1ae2a2e040973c",
+   "title": "AMD recycle ses processeurs pour Steam Deck dans des ordinateurs portables à présent !",
+   "link": "https://hardwareand.co/actualites/breves/amd-recycle-ses-processeurs-pour-steam-deck-dans-des-ordinateurs-portables-a-present",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-01T14:56:55+00:00",
+   "summary": "AMD vient récemment d'ajouter un nouveau processeur mobile à son catalogue : le Ryzen 5 7525U. À première vue, il pourrait s'agir d'un énième processeur \"comme un autre\", AMD nous ayant habitués à recycler régulièrement ses…",
+   "image": "https://hardwareand.co/images/thumb/aerith-sephirot-ff7_thumb.webp",
+   "cat": "cpu",
+   "rumor": false
   },
   {
    "id": "2385c28aea1b0916",
@@ -1692,6 +1836,18 @@
    "tr": true
   },
   {
+   "id": "bc5f38ff4d71bd58",
+   "title": "Quelle surprise, les GeForce RTX Rubin existeraient !",
+   "link": "https://hardwareand.co/actualites/breves/quelle-surprise-les-rtx-rubin-existeraient",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-01T11:01:20+00:00",
+   "summary": "C'est un peu le sentiment que l'on a quand on lit les dernières rumeurs véhiculées par kopite7kimi sur X Ce dernier affirme que l'on peut être optimiste, car il y aurait bel et bien un planning pour la prochaine génération de GPU…",
+   "image": "https://hardwareand.co/images/thumb/nvidia-logo-voyager_thumb.webp",
+   "cat": "gpu",
+   "rumor": false
+  },
+  {
    "id": "d400853b9e0faf55",
    "title": "MSI présente la nouvelle carte mère Z990 avant la révélation du processeur Intel Nova Lake, confirmant la marque LGA 1954",
    "link": "https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design",
@@ -1750,6 +1906,18 @@
    "orig_title": "Qualcomm Reportedly Drops LPDDR6 Support From the Latest Flagship SoC",
    "orig_summary": "For an unexpected reason, Qualcomm is reportedly rumored to drop LPDDR6 support from its next-generation flagship mobile SoC. According to a source from Notebookcheck, Qualcomm's upcoming SM8A75 SoC, which is expected to replace…",
    "tr": true
+  },
+  {
+   "id": "4fc28b771dd1237d",
+   "title": "Première carte mère LGA1954 montrée par MSI, la Z990 Tomahawk WiFi 7 !",
+   "link": "https://hardwareand.co/actualites/breves/premiere-carte-mere-lga1954-montree-par-msi-la-z990-tomahawk-wifi-7",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-01T09:02:27+00:00",
+   "summary": "Après GIGABYTE lors du CES 2026, puis Lenovo hier, voici venir le tour de MSI. Le géant a teasé, c'est-à-dire a montré avec discrétion sa prochaine carte mère LGA1954, la Z990 Tomahawk WiFi 7. Elle fait partie de la série MAG, et…",
+   "image": "https://hardwareand.co/images/thumb/msi-z990-tomahawk-wifi7-teasing_thumb.webp",
+   "cat": "cpu",
+   "rumor": false
   },
   {
    "id": "393449e5cdb24e1b",
@@ -1887,6 +2055,18 @@
    "tr": true
   },
   {
+   "id": "7c1af7c5432f40f9",
+   "title": "Voici un élément à charge en faveur d'un lancement de Nova Lake en début d'année grâce à Lenovo !",
+   "link": "https://hardwareand.co/actualites/breves/voici-un-element-a-charge-en-faveur-dun-lancement-de-nova-lake-en-debut-dannee-grace-a-lenovo",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-11-30T18:00:05+00:00",
+   "summary": "Nova Lake, si vous ne vous en souvenez pas, devrait être lancé à la fin du mois de février d'après les dernières rumeurs. Bien qu'il ne soit pas impossible qu'Intel en parle vaguement au CES, son évènement de 4 jours à Berlin fin…",
+   "image": "https://hardwareand.co/images/thumb/lenovo-legion-z990-smartphone_thumb.webp",
+   "cat": "cpu",
+   "rumor": false
+  },
+  {
    "id": "0c55635abafc9544",
    "title": "Les fuites des benchmarks AMD Radeon 960M et 940M iGPU révèlent des performances prometteuses",
    "link": "https://www.techpowerup.com/355324/amd-radeon-960m-and-940m-igpu-leaked-benchmarks-reveal-promising-performance",
@@ -1902,6 +2082,18 @@
    "tr": true
   },
   {
+   "id": "d760e92271aa5999",
+   "title": "Un serveur Blackwell Ultra retrouvé en Chine ? GIGABYTE plaide la bonne foi et se pose en victime de cette situation",
+   "link": "https://hardwareand.co/actualites/breves/un-serveur-blackwell-ultra-retrouve-en-chine-gigabyte-plaide-la-bonne-foi-et-se-pose-en-victime-de-cette-situation",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-11-30T16:19:09+00:00",
+   "summary": "En fin de semaine dernière, une nouvelle polémique à éclaté au sujet de NVIDIA. \"Les verts\" sont à nouveau aux cœurs de soupçons de non-respect des sanctions états-uniennes, et si leur patron sur le retour Jensen Huang est la…",
+   "image": "https://hardwareand.co/images/thumb/guignols-info-virenque_thumb.webp",
+   "cat": "gpu",
+   "rumor": false
+  },
+  {
    "id": "2eb3b1e4e1560e52",
    "title": "Silicon Motion rejoint l’écosystème NVIDIA MGX AI Factory",
    "link": "https://www.techpowerup.com/355323/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem",
@@ -1915,6 +2107,18 @@
    "orig_title": "Silicon Motion Joins NVIDIA MGX AI Factory Ecosystem",
    "orig_summary": "Silicon Motion Technology Corporation (NasdaqGS: SIMO), a global leader in designing and marketing NAND flash controllers for solid-state storage devices, today announced that it has joined the NVIDIA MGX AI Factory ecosystem,…",
    "tr": true
+  },
+  {
+   "id": "99dcccf19fa78147",
+   "title": "Le mur de l'anti-triche tombe : CachyOS dégaine le support d'Easy Anti-Cheat avant tout le monde",
+   "link": "https://hardwareand.co/actualites/longues/le-mur-de-lanti-triche-tombe-cachyos-degaine-le-support-deasy-anti-cheat-avant-tout-le-monde",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-11-30T14:00:35+00:00",
+   "summary": "Depuis des années, un seul obstacle freinait l'adoption de Linux comme plateforme de jeu grand public : l'anti-triche. Ni la compatibilité, ni les pilotes, ni le catalogue — tout cela est en grande partie réglé depuis Proton —…",
+   "image": "https://hardwareand.co/images/thumb/easy-anti-cheat_thumb.webp",
+   "cat": "logiciel",
+   "rumor": false
   },
   {
    "id": "612ef8bb12640e95",
