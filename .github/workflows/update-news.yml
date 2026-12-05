@@ -2,9 +2,15 @@ name: MAJ automatique des news
 
 on:
   schedule:
-    # Tous les 3 jours à 7h00 UTC (= 9h00 heure de Paris en été)
+    # Tous les 3 jours à 7h00 UTC (8h Paris l'hiver, 9h l'été)
     - cron: '0 7 */3 * *'
+    # + chaque lundi à 5h00 UTC : la page bascule sur la nouvelle semaine dès le matin
+    - cron: '0 5 * * 1'
   workflow_dispatch: {}   # permet aussi un lancement manuel depuis GitHub
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -26,7 +32,7 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet; then
+          if [ -z "$(git status --porcelain)" ]; then
             echo "Aucune nouveauté : rien à publier."
           else
             git add -A

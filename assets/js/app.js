@@ -5,6 +5,21 @@
   var LATEST_URL = 'data/latest.json';
   var CHECK_EVERY_MS = 30 * 60 * 1000; // re-vérifie toutes les 30 min quand l'app est ouverte
 
+  /* ---------- Vidéos : miniature d'abord, lecteur YouTube chargé au clic ---------- */
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.yt-lite') : null;
+    if (!btn || btn.querySelector('iframe')) return;
+    var id = btn.getAttribute('data-id');
+    if (!/^[A-Za-z0-9_-]{11}$/.test(id || '')) return;
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    f.title = btn.getAttribute('aria-label') || 'Vidéo YouTube';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    btn.appendChild(f);
+  });
+
   /* ---------- Service worker ---------- */
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('sw.js').catch(function (e) {

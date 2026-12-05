@@ -1,78 +1,94 @@
-# Site News Informatique — récap hardware quotidien + application (PWA)
+# Site News Informatique — récap hardware automatique + application (PWA)
 
-Site statique + application web progressive (PWA) présentant le récapitulatif des
-actualités hardware, mis à jour **chaque jour** par un agent Claude planifié.
+Site statique + application web progressive (PWA) présentant les actualités hardware,
+**entièrement régénéré par un robot GitHub Actions** (aucune IA, aucun PC allumé requis).
 
 - 🌐 **Site en ligne (gratuit, GitHub Pages)** : https://bredouan06400-jpg.github.io/news-informatique/
 - 📦 **Dépôt** : https://github.com/bredouan06400-jpg/news-informatique
-- 📱 **Application iOS/Android** : c'est le même site, installable (PWA) — QR code dans
-  la section « Application mobile » de la page (`assets/qr/qr-app.png`).
-- 🔔 **Alertes** : `data/latest.json` sert de signal ; l'app affiche une bannière +
-  notification quand une nouvelle édition/mise à jour est publiée.
+- 📱 **Application iOS/Android** : le même site, installable (PWA) — QR code dans la
+  section « Application mobile » (`assets/qr/qr-app.png`).
+- 🔔 **Alertes** : `data/latest.json` sert de signal ; l'app affiche le bouton
+  « 🆕 Nouveautés » + une notification quand le robot publie du nouveau contenu.
+
+## Ce que contient la page (tout est automatique)
+
+| Bloc | Contenu |
+|---|---|
+| En-tête | Semaine ISO en cours (« Semaine 49 — du lundi … au dimanche … ») |
+| 🔴 À la une | Les 3 news les plus marquantes des 7 derniers jours, avec image |
+| Catégories | GPU, CPU, Stockage & Mémoire, Périphériques & Écrans, Logiciels/Drivers/Sécurité, Entreprises & Marché — 8 news max chacune, image de la news principale |
+| 🟡 Rumeurs | News détectées comme rumeurs/fuites (badge jaune) |
+| 🎬 Vidéos | 4 vidéos de moins de 10 jours de chaînes hardware, lecteur chargé au clic |
+| 📚 Le mois en news | Les 4 semaines précédentes, repliables (≈ 1 mois d'historique) |
 
 ## Structure
 
-Emplacement du projet : `F:\Projet info IA\Projet site web AI claude\`
+Emplacement du projet : `F:\IA\Projet info IA\Projet site web AI claude\`
 
 ```
 Projet site web AI claude/          (= dépôt Git → GitHub Pages)
-├── index.html            ← page d'accueil (édition de la semaine en cours)
-├── manifest.webmanifest  ← manifeste PWA (nom, icônes, couleurs)
-├── sw.js                 ← service worker (hors-ligne + cache) ; VERSION à incrémenter à chaque MAJ
-├── data/latest.json      ← signal d'alerte « nouvelles news » lu par l'application
-├── assets/
-│   ├── js/app.js         ← installation PWA, bannière et notifications
-│   ├── qr/qr-app.png     ← QR code d'installation (pointe vers le site en ligne)
-│   └── img/              ← icônes de l'app + images des news (crédits en légende)
-└── archives/             ← anciennes éditions (AAAA-SNN.html)
+├── index.html             ← page GÉNÉRÉE par le robot (ne pas éditer à la main)
+├── scripts/
+│   ├── template.html      ← gabarit de la page (mise en forme, CSS, sections fixes)
+│   └── update_news.py     ← le robot (bibliothèque standard Python uniquement)
+├── data/
+│   ├── news.json          ← base des news du dernier mois + vidéos récentes
+│   └── latest.json        ← signal d'alerte lu par l'application
+├── manifest.webmanifest   ← manifeste PWA
+├── sw.js                  ← service worker (hors-ligne) ; VERSION réécrite par le robot
+├── assets/js/app.js       ← installation PWA, alertes, lecteur vidéo au clic
+├── assets/img/            ← icônes + images de secours par catégorie
+└── .github/workflows/update-news.yml  ← planification du robot
 ```
 
-## Ouvrir le site
+## Le robot (`scripts/update_news.py`)
 
-Double-cliquer sur `index.html` (tout fonctionne en local), ou servir le dossier :
+Planification : **tous les 3 jours à 7h UTC** + **chaque lundi à 5h UTC** (bascule de
+semaine dès le matin). Lancement manuel : onglet **Actions** → « MAJ automatique des
+news » → **Run workflow**.
+
+À chaque passage :
+1. Lit les flux RSS (Cowcotland, Hardware & Co, Tom's Hardware FR/EN, Les Numériques,
+   Clubic, 01net, Frandroid, TechPowerUp, Phoronix, The Verge) et les flux YouTube
+   (Hardware Unboxed, Gamers Nexus, Linus Tech Tips, JayzTwoCents, Digital Foundry).
+2. Classe chaque news par catégorie (mots-clés), détecte les rumeurs, écarte les bons
+   plans / promos, les tutoriels et le hors-sujet (smartphones, consoles, TV…).
+3. Classe « À la une » par un score : catégorie, mots forts (lancement, annonce, faille,
+   prix…), **recoupement par plusieurs sources**, fraîcheur, source francophone.
+4. Fusionne avec `data/news.json`, supprime ce qui a plus de 4 semaines + la semaine en cours.
+   **Traduit automatiquement en français** les titres/résumés anglais et les titres de
+   vidéos (service gratuit Google Traduction, sans clé) — une seule fois par news, le
+   texte original est conservé (`orig_title`) et visible au survol du repère « EN→FR ».
+   Si le service ne répond pas, l'original s'affiche avec « EN » et sera retraduit au
+   passage suivant. Le classement se fait toujours sur le texte original.
+5. Régénère `index.html` depuis `scripts/template.html`, met à jour `latest.json` et `sw.js`.
+6. Ne publie rien s'il n'y a ni nouvelle news, ni nouvelle vidéo, ni changement de semaine.
+
+Options locales : `--force` (régénère sans nouveauté), `--offline` (sans réseau, depuis
+`news.json` — utile pour tester une modification du gabarit).
+
+## Tester en local
 
 ```powershell
-& "G:\Projet jeux\Moteur Graphique\UE_5.8\Engine\Binaries\ThirdParty\Python3\Win64\python.exe" -m http.server 8787 --directory "F:\Projet info IA\Projet site web AI claude"
-# puis ouvrir http://localhost:8787
+py -3.12 scripts\update_news.py
 ```
 
-## Publication
+```powershell
+py -3.12 -m http.server 8787
+```
 
-Chaque `git push` sur `main` redéploie automatiquement le site sur GitHub Pages (~1 min).
+Puis ouvrir http://localhost:8787.
 
-**Robot autonome (GitHub Actions)** — `.github/workflows/update-news.yml` : tous les
-3 jours à 7h UTC (9h Paris l'été), GitHub exécute `scripts/update_news.py` **dans le
-cloud, sans PC ni Claude** : lecture des flux RSS des sources, filtrage hardware des
-3-4 derniers jours, régénération de la section « ⚡ Dernières actualités » d'index.html
-(entre les marqueurs `AUTO-NEWS-START/END`), mise à jour de `data/latest.json` (alerte
-PWA) et de la version du service worker, puis commit + push. Lancement manuel possible
-depuis l'onglet Actions du dépôt (« Run workflow »).
+## Modifier le site
 
-**Sections éditoriales** (À la une, GPU, CPU…) : enrichies à la demande via Claude Code
-(« mets à jour le site news ») ; la tâche planifiée Claude
-« maj-hebdo-site-news-informatique » existe toujours mais est **en pause**.
-
-## Mise à jour hebdomadaire (procédure)
-
-1. Copier `index.html` vers `archives/2026-S26.html` (numéro de la semaine sortante).
-2. Collecter les news de la semaine écoulée (lundi→dimanche) sur : VideoCardz,
-   Cowcotland, Hardware & Co, Tom's Hardware, TechPowerUp, Phoronix, The Verge.
-3. Ne retenir que : lancements officiels, benchmarks significatifs, drivers majeurs,
-   failles critiques, mouvements de prix, rumeurs très crédibles (marquées « Rumeur »),
-   annonces d'entreprises majeures.
-4. Télécharger 1 image par grande section (GPU/CPU/Mémoire/Écran) dans `assets/img/`
-   et créditer la source dans la légende (`figcaption`).
-5. Ajouter 1–2 vidéos YouTube pertinentes (iframe `youtube.com/embed/<id>`).
-6. Mettre à jour le titre (numéro de semaine + dates), la date de « Dernière mise à
-   jour » et la section « À surveiller ».
-
-> Astuce : demander à Claude Code « mets à jour le site news pour la semaine écoulée »
-> reproduit toute cette procédure automatiquement.
+- **Mise en forme / textes fixes** : éditer `scripts/template.html`, puis lancer
+  `py -3.12 scripts\update_news.py --offline --force`.
+- **Sources, catégories, mots-clés, exclusions** : listes en tête de `update_news.py`.
 
 ## Notes
 
-- Vignettes « Rumeur » (jaune) obligatoires pour tout contenu non officiel.
-- Rester factuel et neutre ; pas de tests de produits > 6 mois ; pas de republication
-  sans valeur ajoutée.
-- Les images restent la propriété de leurs ayants droit (usage revue de presse) —
-  à remplacer avant toute mise en ligne publique si nécessaire.
+- Les images et vidéos sont affichées depuis les sites d'origine (pas de copie) et
+  renvoient vers l'article ou la vidéo ; si une image ne charge plus, une image de
+  secours de la catégorie la remplace.
+- Hardware & Co : flux momentanément inaccessible (certificat HTTPS expiré côté site) ;
+  le robot le réessaie à chaque passage. VideoCardz bloque les robots (403).

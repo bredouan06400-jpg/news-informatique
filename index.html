@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Récapitulatif des actualités hardware et informatique — GPU, CPU, mémoire, écrans, drivers et sécurité. Mis à jour chaque jour.">
-<title>News Informatique — Semaine 27 (29 juin – 5 juillet 2026)</title>
+<meta name="description" content="Récapitulatif des actualités hardware et informatique — GPU, CPU, mémoire, écrans, drivers et sécurité. Mis à jour automatiquement.">
+<title>News Informatique — Semaine 49</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0d1117">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
@@ -13,69 +13,94 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="News Info">
+<link rel="preconnect" href="https://i.ytimg.com">
+<!-- GENERATED-BY-ROBOT v2 : page régénérée par scripts/update_news.py, ne pas éditer à la main -->
 <style>
   :root{
     --bg:#0d1117; --bg2:#161b22; --card:#1c2330; --border:#2d3748;
-    --txt:#e6edf3; --muted:#9aa7b5; --accent:#38bdf8; --hot:#f87171; --ok:#4ade80;
+    --txt:#e6edf3; --muted:#9aa7b5; --accent:#38bdf8; --hot:#f87171; --ok:#4ade80; --warn:#facc15;
   }
   *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-padding-top:64px}
   body{background:var(--bg);color:var(--txt);font-family:'Segoe UI',system-ui,sans-serif;line-height:1.6}
   a{color:var(--accent);text-decoration:none}
   a:hover{text-decoration:underline}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 
-  header{background:linear-gradient(135deg,#0d1117 0%,#1a2440 60%,#312e5e 100%);border-bottom:1px solid var(--border);padding:48px 0 32px}
+  header{background:linear-gradient(135deg,#0d1117 0%,#1a2440 60%,#312e5e 100%);border-bottom:1px solid var(--border);padding:44px 0 28px}
   header h1{font-size:2rem;letter-spacing:.5px}
   header .semaine{color:var(--accent);font-weight:600;margin-top:6px}
   header .maj{color:var(--muted);font-size:.85rem;margin-top:10px}
 
   nav{position:sticky;top:0;background:rgba(13,17,23,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--border);z-index:10}
-  nav ul{display:flex;flex-wrap:wrap;gap:4px;list-style:none;padding:8px 0}
-  nav a{display:block;padding:6px 12px;border-radius:8px;color:var(--txt);font-size:.9rem}
+  nav .wrap{position:relative}
+  nav ul{display:flex;flex-wrap:nowrap;gap:2px;list-style:none;padding:8px 130px 8px 0;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  nav ul::-webkit-scrollbar{display:none}
+  nav a{display:block;padding:6px 10px;border-radius:8px;color:var(--txt);font-size:.88rem;white-space:nowrap}
   nav a:hover{background:var(--card);text-decoration:none;color:var(--accent)}
 
-  section{padding:36px 0;border-bottom:1px solid var(--border)}
-  h2{font-size:1.35rem;margin-bottom:18px;display:flex;align-items:center;gap:10px}
-  h2 .tag{font-size:.7rem;background:var(--card);border:1px solid var(--border);color:var(--muted);padding:2px 10px;border-radius:999px;font-weight:400}
+  section{padding:34px 0;border-bottom:1px solid var(--border)}
+  h2{font-size:1.35rem;margin-bottom:18px;display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+  h2 .tag,.tag{font-size:.7rem;background:var(--card);border:1px solid var(--border);color:var(--muted);padding:2px 10px;border-radius:999px;font-weight:400}
 
   .une-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
   .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+  .card.une{padding:0;overflow:hidden}
+  .card.une .une-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+  .card.une .une-img img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0a0d12}
   .card h3{font-size:1.05rem;line-height:1.35}
+  .card h3 a{color:var(--txt)}
   .card p{color:var(--muted);font-size:.92rem;flex:1}
-  .card .src{font-size:.8rem}
-  .badge{align-self:flex-start;font-size:.7rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
-  .badge.hot{background:rgba(248,113,113,.15);color:var(--hot);border:1px solid rgba(248,113,113,.4)}
-  .badge.rumeur{background:rgba(250,204,21,.12);color:#facc15;border:1px solid rgba(250,204,21,.35)}
-  .badge.officiel{background:rgba(74,222,128,.12);color:var(--ok);border:1px solid rgba(74,222,128,.35)}
+  .card .src{font-size:.8rem;color:var(--muted)}
+  .badge{align-self:flex-start;display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:2px 10px;border-radius:999px;vertical-align:middle}
+  .badge.cat{background:rgba(56,189,248,.12);color:var(--accent);border:1px solid rgba(56,189,248,.35)}
+  .badge.rumeur{background:rgba(250,204,21,.12);color:var(--warn);border:1px solid rgba(250,204,21,.35)}
+  .lang{font-size:.62rem;font-weight:700;color:var(--muted);border:1px solid var(--border);border-radius:4px;padding:0 4px;margin-left:4px;vertical-align:middle}
 
   .cat{display:grid;grid-template-columns:340px 1fr;gap:24px;align-items:start}
-  .cat figure{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+  .cat.noimg{grid-template-columns:1fr}
+  .cat figure{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;position:sticky;top:64px}
   .cat img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;background:#0a0d12}
   .cat figcaption{padding:10px 14px;font-size:.78rem;color:var(--muted)}
-  ul.news{list-style:none;display:flex;flex-direction:column;gap:14px}
-  ul.news li{background:var(--bg2);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:14px 16px}
-  ul.news li.rumeur{border-left-color:#facc15}
-  ul.news b{color:var(--txt)}
-  ul.news p{color:var(--muted);font-size:.92rem;margin:4px 0 6px}
+  ul.news{list-style:none;display:flex;flex-direction:column;gap:12px}
+  ul.news li{background:var(--bg2);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:13px 16px}
+  ul.news li.rumeur{border-left-color:var(--warn)}
+  ul.news b a{color:var(--txt)}
+  ul.news p{color:var(--muted);font-size:.9rem;margin:4px 0 6px}
   ul.news .src{font-size:.8rem;color:var(--muted)}
+  .empty{color:var(--muted);font-style:italic}
 
-  .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
   .video-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
-  .video-card iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
-  .video-card .vc-body{padding:14px 16px}
-  .video-card .vc-body p{color:var(--muted);font-size:.85rem;margin-top:4px}
+  .yt-lite{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;cursor:pointer;background:#000}
+  .yt-lite img{width:100%;height:100%;object-fit:cover;display:block;opacity:.88;transition:opacity .15s}
+  .yt-lite:hover img{opacity:1}
+  .yt-lite .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:62px;height:44px;border-radius:12px;background:rgba(220,38,38,.92);color:#fff;font-size:1.2rem;display:flex;align-items:center;justify-content:center}
+  .yt-lite iframe,.video-card iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video-card .vc-body{padding:12px 14px}
+  .video-card .vc-body b{font-size:.92rem;line-height:1.35;display:block}
+  .video-card .vc-body p{color:var(--muted);font-size:.8rem;margin-top:4px}
 
-  .watch li{border-left-color:#a78bfa}
+  details.week{background:var(--card);border:1px solid var(--border);border-radius:12px;margin-bottom:12px}
+  details.week summary{cursor:pointer;padding:14px 18px;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap;list-style:none}
+  details.week summary::-webkit-details-marker{display:none}
+  details.week summary::before{content:'▸';color:var(--accent);transition:transform .15s}
+  details.week[open] summary::before{transform:rotate(90deg)}
+  .week-body{padding:0 18px 16px}
+  .week-body h4{font-size:.92rem;margin:14px 0 6px;color:var(--accent)}
+  ul.mini{list-style:none;display:flex;flex-direction:column;gap:5px}
+  ul.mini li{font-size:.88rem;border-bottom:1px dashed var(--border);padding-bottom:5px}
+  ul.mini li a{color:var(--txt)}
+  ul.mini .src{color:var(--muted);font-size:.76rem;margin-left:6px}
+
   footer{padding:28px 0 48px;color:var(--muted);font-size:.85rem}
-  footer ul{list-style:none;display:flex;flex-direction:column;gap:4px;margin-top:10px}
 
   .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-  .btn{cursor:pointer;font-size:.9rem;font-weight:600;padding:9px 16px;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--txt);transition:transform .1s, border-color .15s}
-  .btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+  .btn{cursor:pointer;font-size:.9rem;font-weight:600;padding:9px 16px;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--txt);transition:transform .1s, border-color .15s;text-decoration:none}
+  .btn:hover{border-color:var(--accent);transform:translateY(-1px);text-decoration:none}
   .btn.primary{background:var(--accent);border-color:var(--accent);color:#04121c}
   .btn:disabled{opacity:.65;cursor:default;transform:none}
 
-  nav .wrap{position:relative}
   #updateChip{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:6px;background:#0e2a3d;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:5px 13px;font-size:.8rem;font-weight:700;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.45);animation:pulseChip 2s infinite}
   #updateChip:hover{background:var(--accent);color:#04121c}
   @keyframes pulseChip{0%,100%{box-shadow:0 0 0 0 rgba(56,189,248,.35)}50%{box-shadow:0 0 0 7px rgba(56,189,248,0)}}
@@ -90,10 +115,8 @@
   @media (max-width:720px){ .app-grid{grid-template-columns:1fr} .qr-box{margin:0 auto} }
 
   @media (max-width:820px){
-    .cat{grid-template-columns:1fr} header h1{font-size:1.5rem}
-    nav ul{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-    nav ul::-webkit-scrollbar{display:none}
-    nav a{white-space:nowrap}
+    .cat{grid-template-columns:1fr} .cat figure{position:static}
+    header h1{font-size:1.5rem}
   }
 </style>
 </head>
@@ -101,14 +124,14 @@
 
 <header>
   <div class="wrap">
-    <h1>🗓️ News Informatique — Semaine 27</h1>
-    <div class="semaine">Du lundi 29 juin au dimanche 5 juillet 2026 · semaine en cours</div>
-    <div class="maj">Dernière mise à jour : 4 décembre 2026 · Toutes les sources sont vérifiées, les rumeurs sont explicitement signalées.</div>
+    <h1>🗓️ News Informatique — Semaine 49</h1>
+    <div class="semaine">Du lundi 30 novembre au dimanche 6 décembre 2026 · semaine en cours</div>
+    <div class="maj">Dernière mise à jour : 5 décembre 2026 à 14:42 (automatique) · Sélection automatique depuis les sources hardware, rumeurs signalées.</div>
     <div class="actions">
       <button id="installBtn" class="btn primary" hidden>📲 Installer l'application</button>
       <button id="notifBtn" class="btn">🔔 Activer les alertes news</button>
-      <a class="btn" href="#app" style="text-decoration:none">📱 Application mobile &amp; QR code</a>
-      <a class="btn" href="archives/2026-S26.html" style="text-decoration:none">📚 Édition précédente (S26)</a>
+      <a class="btn" href="#archives">📚 Le mois en news</a>
+      <a class="btn" href="#app">📱 Application &amp; QR code</a>
     </div>
   </div>
 </header>
@@ -117,15 +140,16 @@
   <div class="wrap">
     <ul>
       <li><a href="#une">🔴 À la une</a></li>
-      <li><a href="#flux">⚡ Flux</a></li>
-      <li><a href="#gpu">GPU</a></li>
-      <li><a href="#cpu">CPU</a></li>
-      <li><a href="#memoire">Stockage &amp; Mémoire</a></li>
-      <li><a href="#ecrans">Périphériques &amp; Écrans</a></li>
-      <li><a href="#drivers">Drivers &amp; Sécurité</a></li>
+      <li><a href="#gpu">🎮 GPU</a></li>
+      <li><a href="#cpu">🧠 CPU</a></li>
+      <li><a href="#memoire">💾 Stockage</a></li>
+      <li><a href="#ecrans">🖥️ Périphériques</a></li>
+      <li><a href="#logiciel">🛠️ Logiciels</a></li>
+      <li><a href="#marche">🏢 Entreprises</a></li>
+      <li><a href="#rumeurs">🟡 Rumeurs</a></li>
       <li><a href="#videos">🎬 Vidéos</a></li>
-      <li><a href="#suivre">À surveiller</a></li>
-      <li><a href="#app">📱 Application</a></li>
+      <li><a href="#archives">📚 Mois</a></li>
+      <li><a href="#app">📱 App</a></li>
     </ul>
     <button id="updateChip" hidden title="De nouvelles news sont disponibles — cliquer pour actualiser">🆕 Nouveautés</button>
   </div>
@@ -133,274 +157,594 @@
 
 <main class="wrap">
 
-  <!-- ============ À LA UNE ============ -->
   <section id="une">
-    <h2>🔴 À la une <span class="tag">3 news majeures de la semaine</span></h2>
+    <h2>🔴 À la une <span class="tag">les 3 news marquantes des 7 derniers jours</span></h2>
     <div class="une-grid">
-      <article class="card">
-        <span class="badge officiel">Officiel</span>
-        <h3>Sondage Steam de juin : un GPU de laptop n°1 pour la première fois de l'histoire</h3>
-        <p>Publié le 1ᵉʳ juillet, le sondage matériel Steam consacre la GeForce RTX 4060 Laptop (3,81 %) qui double la RTX 3060 desktop (3,73 %) — une première qui illustre la panne d'attractivité des cartes desktop actuelles. Autres jalons : Windows 11 dépasse 70 % et AMD réduit l'écart CPU avec Intel à moins de 9 points.</p>
-        <span class="src">Source : <a href="https://www.thefpsreview.com/2026/07/06/steam-hardware-survey-june-2026-a-laptop-gpu-just-topped-the-chart-for-the-first-time/" target="_blank" rel="noopener">The FPS Review</a></span>
+      <article class="card une">
+        <a class="une-img" href="https://www.clubic.com/actualite-642907-amd-lance-le-ryzen-5-7525u-l-apu-du-steam-deck-debarque-sur-pc-portables.html" target="_blank" rel="noopener"><img src="https://pic.clubic.com/v1/images/2255015/raw" alt="AMD lance le Ryzen 5 7525U : l’APU du Steam Deck débarque sur PC portables" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/img/cpu_5800x3d.jpg'"></a>
+        <div class="une-body">
+          <span class="badge cat">🧠 CPU &amp; Plateformes</span>
+          <h3><a href="https://www.clubic.com/actualite-642907-amd-lance-le-ryzen-5-7525u-l-apu-du-steam-deck-debarque-sur-pc-portables.html" target="_blank" rel="noopener">AMD lance le Ryzen 5 7525U : l’APU du Steam Deck débarque sur PC portables</a></h3>
+          <p>Petit clin d&#x27;œil de l&#x27;histoire à la console portable lancée par Valve il y a bientôt cinq ans : son processeur se retrouve dans le monde du laptop.</p>
+          <span class="src">Source : Clubic — 5 décembre 2026</span>
+        </div>
       </article>
-      <article class="card">
-        <span class="badge officiel">Confirmé (patch Linux)</span>
-        <h3>Zen 6 « LP » : AMD confirme une 3ᵉ classe de cœurs basse consommation</h3>
-        <p>Un patch du noyau Linux publié par AMD le 1ᵉʳ juillet révèle des cœurs « Zen 6 LP » dédiés aux tâches de fond, aux côtés des Zen 6 et Zen 6C — la réponse d'AMD aux E-cores d'Intel. Les APU mobiles « Medusa Point » en embarqueraient deux, et ces cœurs alimentent les rumeurs autour de la PS6 portable.</p>
-        <span class="src">Sources : <a href="https://www.tomshardware.com/pc-components/cpus/amd-confirms-low-power-cpu-cores-in-linux-kernel-patch-zen-6-chips-could-follow-in-intels-footsteps-with-new-core-type-for-background-tasks" target="_blank" rel="noopener">Tom's Hardware</a> · <a href="https://www.pcgamer.com/hardware/processors/amds-next-gen-zen-6-cpu-cores-will-come-in-a-low-power-compact-flavour-which-should-help-laptop-batteries-last-even-longer/" target="_blank" rel="noopener">PC Gamer</a></span>
+      <article class="card une">
+        <a class="une-img" href="https://www.techpowerup.com/355336/gpu-prices-climbed-another-6-in-november-rtx-5090-got-cheaper" target="_blank" rel="noopener"><img src="https://www.techpowerup.com/img/wBHUV1F9qW3c9EVX.jpg" alt="Les prix des GPU ont encore grimpé de 6 % en novembre, le RTX 5090 est devenu « moins cher »" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/img/gpu_rtx50_computex.jpg'"></a>
+        <div class="une-body">
+          <span class="badge cat">🎮 GPU &amp; Cartes graphiques</span>
+          <h3><a href="https://www.techpowerup.com/355336/gpu-prices-climbed-another-6-in-november-rtx-5090-got-cheaper" target="_blank" rel="noopener">Les prix des GPU ont encore grimpé de 6 % en novembre, le RTX 5090 est devenu « moins cher »</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : GPU Prices Climbed Another 6% in November, RTX 5090 Got &quot;Cheaper&quot;">EN→FR</span></h3>
+          <p>À la surprise de personne, les prix des cartes graphiques ont également poursuivi leur hausse jusqu’en novembre. Selon la mise à jour mensuelle des prix de Hardware Unboxed, les prix des GPU ont encore augmenté de 6 % en moyenne en novembre, mais il y a eu…</p>
+          <span class="src">Source : TechPowerUp — 30 novembre 2026</span>
+        </div>
       </article>
-      <article class="card">
-        <span class="badge hot">Marché</span>
-        <h3>Première historique : AMD dépasse Intel en revenus datacenter</h3>
-        <p>5,8 milliards de dollars contre 5,1 pour Intel sur le trimestre : AMD passe devant pour la première fois. En bourse, la semaine fut des montagnes russes : records au 30 juin (+7 % AMD, +6 % Intel) puis correction sévère début juillet, sur fond de doutes autour des rendements du process Intel 18A.</p>
-        <span class="src">Sources : <a href="https://www.cnbc.com/2026/06/30/ai-chip-rally-in-q2-adds-2-trillion-in-value-to-micron-intel-amd-.html" target="_blank" rel="noopener">CNBC</a> · <a href="https://247wallst.com/investing/2026/06/30/intel-amd-jump-7-as-chip-stocks-catch-a-risk-on-bid/" target="_blank" rel="noopener">24/7 Wall St.</a></span>
+      <article class="card une">
+        <a class="une-img" href="https://www.01net.com/actualites/229-failles-chrome-google-colmate-nouveau-montagne-vulnerabilites.html" target="_blank" rel="noopener"><img src="https://www.01net.com/app/uploads/2026/10/Google-Chrome-1344x896.jpg" alt="229 failles Chrome d’un coup : Google colmate à nouveau une montagne de vulnérabilités" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.closest('figure,a').style.display='none'"></a>
+        <div class="une-body">
+          <span class="badge cat">🛠️ Logiciels, Drivers &amp; Sécurité</span>
+          <h3><a href="https://www.01net.com/actualites/229-failles-chrome-google-colmate-nouveau-montagne-vulnerabilites.html" target="_blank" rel="noopener">229 failles Chrome d’un coup : Google colmate à nouveau une montagne de vulnérabilités</a></h3>
+          <p>Google déploie une nouvelle mise à jour de sécurité sur Chrome. Cette nouvelle salve de correctifs corrige 229 failles, dont 21 vulnérabilités critiques. Une bonne partie de ces défaillances a été signalée par des chercheurs…</p>
+          <span class="src">Source : 01net — 4 décembre 2026</span>
+        </div>
       </article>
     </div>
   </section>
 
-  <!-- ============ FLUX AUTOMATIQUE ============ -->
-  <section id="flux">
-    <h2>⚡ Dernières actualités <span class="tag">flux automatique · tous les 3 jours · sans intervention</span></h2>
-    <ul class="news">
-<!-- AUTO-NEWS-START -->
-    <li>
-      <b><a href="https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered" target="_blank" rel="noopener">Intel Foundry customers mulling equity investments, CFO reveals</a></b>
-      <p>Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.</p>
-      <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://hardwareand.co/actualites/breves/amd-aussi-bosse-sur-sa-solution-de-neural-rendering" target="_blank" rel="noopener">AMD aussi bosse sur sa solution de Neural Rendering</a></b>
-      <p>AMD allume un feu comme la news de ce matin avec Mark Papermaster, et essaye de l&#x27;éteindre avec Jack Huynh. Ce dernier a répondu favorablement à une interview dont il est ressorti divers éléments intéressants. Avant de vous excite…</p>
-      <span class="src">Hardware &amp; Co — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute" target="_blank" rel="noopener">Jensen Huang’s testimony does not compute</a></b>
-      <p>Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hear…</p>
-      <span class="src">The Verge — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale" target="_blank" rel="noopener">The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday</a></b>
-      <p>Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still goi…</p>
-      <span class="src">The Verge — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver" target="_blank" rel="noopener">AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver</a></b>
-      <p>AMD today posted a request for comments (RFC) patch series of 34 patches introducing PF SR-IOV host driver support for the AMDGPU Linux kernel graphics driver. PF SR-IOV host driver functionality is for use in the host to control …</p>
-      <span class="src">Phoronix — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market" target="_blank" rel="noopener">AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops</a></b>
-      <p>As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.</p>
-      <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.techpowerup.com/355482/intel-launches-arc-pro-b65-super-workstation-graphics-card" target="_blank" rel="noopener">Intel Launches Arc Pro B65 Super Workstation Graphics Card</a></b>
-      <p>Intel has introduced the Arc Pro B65 Super graphics card, a higher-performance version of its workstation GPU lineup. The new variant keeps the standard Arc Pro B65 GPU with 20 Xe2 cores. However, it allows AIB partners to use hig…</p>
-      <span class="src">TechPowerUp — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5" target="_blank" rel="noopener">Intel Nova Lake P&#x27;s Xe3P Graphics Enabled-By-Default For Linux 7.5</a></b>
-      <p>Following Linux 7.3 treating Nova Lake S graphics as stable along with the U, H, and HX variants in being enabled by default and no longer hidden behind the &quot;force_probe&quot; module parameter, the upcoming Linux 7.5 kernel will be pro…</p>
-      <span class="src">Phoronix — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0" target="_blank" rel="noopener">Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS</a></b>
-      <p>Where large enterprise SSD roadmaps stand on capacity and speed, from the NAND makers to DapuStor, Phison and FADU, date by date.</p>
-      <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled" target="_blank" rel="noopener">Valve’s canceled indie showcase has left some developers scrambling</a></b>
-      <p>Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty&#x27;s Adventure. He planned to showcase the game during Steam&#x27;s February Next Fest event, a virtual …</p>
-      <span class="src">The Verge — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.techpowerup.com/355479/asrock-all-in-one-liquid-coolers-fully-support-the-upcoming-intel-lga1954-socket" target="_blank" rel="noopener">(PR) ASRock All-in-One Liquid Coolers Fully Support the Upcoming Intel LGA1954 Socket</a></b>
-      <p>ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, today announced that its entire lineup of AIO (All-In-One) CPU liquid coolers for Inte…</p>
-      <span class="src">TechPowerUp — 4 décembre 2026</span>
-    </li>
-    <li>
-      <b><a href="https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat" target="_blank" rel="noopener">AI video can now reframe reality, making it harder than ever to tell what’s real</a></b>
-      <p>AI-generated video isn&#x27;t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that&#x27;s not a hypothetical idea. The latest video…</p>
-      <span class="src">The Verge — 4 décembre 2026</span>
-    </li>
-<!-- AUTO-NEWS-END -->
-    </ul>
-    <p style="color:var(--muted);font-size:.8rem;margin-top:10px"><em>Section alimentée automatiquement depuis les flux RSS officiels des sources (titres dans leur langue d'origine). Les sections éditoriales ci-dessous sont enrichies séparément.</em></p>
-  </section>
-
-  <!-- ============ GPU ============ -->
   <section id="gpu">
-    <h2>🎮 GPU &amp; Cartes graphiques</h2>
+    <h2>🎮 GPU &amp; Cartes graphiques <span class="tag">8 news · 7 derniers jours</span></h2>
     <div class="cat">
       <figure>
-        <img src="assets/img/gpu_rtx50_computex.jpg" alt="Cartes GeForce RTX 50 des partenaires NVIDIA">
-        <figcaption>Les GeForce RTX 50 des partenaires NVIDIA. Image : NVIDIA.</figcaption>
+        <a href="https://www.techpowerup.com/355500/graphics-card-shipments-drop-9-9-in-q3-2026-as-buyers-pull-back-amd-gains-ground" target="_blank" rel="noopener"><img src="https://www.techpowerup.com/img/TEclgczyqjVefz6v.jpg" alt="Les livraisons de cartes graphiques chutent de 9,9 % au troisième trimestre 2026 alors que les acheteurs reculent et AMD gagne du terrain" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/img/gpu_rtx50_computex.jpg'"></a>
+        <figcaption>Les livraisons de cartes graphiques chutent de 9,9 % au troisième trimestre 2026 alors que les acheteurs reculent et AMD gagne du terrain — image : TechPowerUp</figcaption>
       </figure>
       <ul class="news">
-        <li>
-          <b>Steam : la RTX 4060 Laptop devient le GPU le plus répandu au monde</b>
-          <p>Le sondage de juin (publié le 1ᵉʳ juillet) place pour la première fois une puce mobile en tête (3,81 %). Le symptôme d'un marché desktop figé : cartes hors de prix, entrée de gamme absente, et des joueurs qui basculent vers les PC portables RTX.</p>
-          <span class="src">Source : <a href="https://www.thefpsreview.com/2026/07/06/steam-hardware-survey-june-2026-a-laptop-gpu-just-topped-the-chart-for-the-first-time/" target="_blank" rel="noopener">The FPS Review</a></span>
-        </li>
-        <li>
-          <b>DLSS 4.5 Ray Reconstruction annoncé pour août</b>
-          <p>NVIDIA a précisé le calendrier de son nouveau modèle de Ray Reconstruction : +35 % de capacité de calcul et +20 % de paramètres à performances égales, déploiement prévu en août pour les RTX.</p>
-          <span class="src">Source : <a href="https://www.nvidia.com/en-us/geforce/news/gfecnt/20266/computex-2026-nvidia-geforce-rtx-announcements/" target="_blank" rel="noopener">NVIDIA</a></span>
-        </li>
-        <li class="rumeur">
-          <b>RTX 50 Super fin 2026 / début 2027, RDNA 5 possiblement avancé</b> <span class="badge rumeur">Rumeur</span>
-          <p>Les fuites continuent d'évoquer des RTX 50 Super pour la fin 2026 ou le T1 2027, pendant qu'AMD pourrait avancer ses Radeon RDNA 5 desktop pour prendre l'avantage du premier arrivé.</p>
-          <span class="src">Source : <a href="https://www.notebookcheck.net/Much-needed-good-news-for-PC-gamers-Next-gen-RDNA-5-GPUs-could-launch-earlier-than-expected.1326207.0.html" target="_blank" rel="noopener">Notebookcheck</a></span>
-        </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355500/graphics-card-shipments-drop-9-9-in-q3-2026-as-buyers-pull-back-amd-gains-ground" target="_blank" rel="noopener">Les livraisons de cartes graphiques chutent de 9,9 % au troisième trimestre 2026 alors que les acheteurs reculent et AMD gagne du terrain</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Graphics Card Shipments Drop 9.9% in Q3 2026 as Buyers Pull Back, AMD Gains Ground">EN→FR</span>
+        <p>Après que les livraisons de cartes graphiques AIB de bureau ont atteint 12,5 millions d&#x27;unités au deuxième trimestre 2026, ce qui était le plus élevé depuis début 2022, elles ont chuté de 9,9 % d&#x27;un trimestre à l&#x27;autre pour atteindre 11,2 millions au troisième trimestre, et de 6,6 % par rapport au même trimestre de l&#x27;année dernière.…</p>
+        <span class="src">TechPowerUp — 5 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.lesnumeriques.com/carte-graphique/il-tente-depuis-trois-ans-d-ameliorer-les-performances-de-sa-nvidia-rtx-3050-claude-l-aide-a-decouvrir-une-limitation-cachee-dans-la-carte-graphique-n269248.html" target="_blank" rel="noopener">Il tente depuis trois ans d&#x27;améliorer les performances de sa Nvidia RTX 3050, Claude l&#x27;aide à découvrir une limitation cachée dans la carte graphique</a></b>
+        <p>Cela faisait trois ans que Pieter, appelé SkatterBencher en ligne, cherchait une explication aux performances de sa RTX 3050. Ce passionné d&#x27;informatique a finalement découvert une limitation cachée de sa carte graphique Nvidia…</p>
+        <span class="src">Les Numériques — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355301/gigabyte-launches-amd-radeon-rx-9060-gaming-oc-8-gb-gpu" target="_blank" rel="noopener">Gigabyte lance le GPU AMD Radeon RX 9060 Gaming OC 8 Go</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Gigabyte Launches AMD Radeon RX 9060 Gaming OC 8 GB GPU">EN→FR</span>
+        <p>Gigabyte a officiellement lancé l&#x27;AMD Radeon RX 9060 Gaming OC 8 Go, une nouvelle carte graphique de jeu overclockée en usine dotée du GPU RX 9060 d&#x27;AMD dans une configuration à trois ventilateurs. Par rapport à la conception de référence, le GPU 28-CU dans le…</p>
+        <span class="src">TechPowerUp — 29 novembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works" target="_blank" rel="noopener">AMD prévoit d&#x27;apporter FSR à davantage de générations de Radeon, le rendu neuronal est en préparation</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD Plans to Bring FSR to More Radeon Generations, Neural Rendering in the Works">EN→FR</span>
+        <p>Jack Huynh, directeur d&#x27;AMD, s&#x27;est entretenu avec Geoff Keighley avant les Game Awards 2026 pour une discussion au coin du feu, et apparemment, les propriétaires de Radeon ont quelque chose à espérer. Entre autres choses, Huynh a souligné qu&#x27;AMD avait rétroporté…</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.clubic.com/actualite-642856-votre-vieille-rtx-20-ou-30-a-encore-du-jus-un-mod-dlss-promet-jusqu-a-15-d-images-en-plus.html" target="_blank" rel="noopener">Votre vieille RTX 20 ou 30 a encore du jus : un mod DLSS promet jusqu&#x27;à 15 % d&#x27;images en plus</a></b>
+        <p>Un moddeur fait tourner le DLSS des GeForce RTX 20 et 30 en INT8, un format de calcul plus léger. À la clé, jusqu’à 15 % d’images par seconde en plus et des temps d’image plus réguliers, au prix de quelques artefacts.</p>
+        <span class="src">Clubic — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355482/intel-launches-arc-pro-b65-super-workstation-graphics-card" target="_blank" rel="noopener">Intel lance la carte graphique Arc Pro B65 Super Workstation</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel Launches Arc Pro B65 Super Workstation Graphics Card">EN→FR</span>
+        <p>Intel a présenté la carte graphique Arc Pro B65 Super, une version plus performante de sa gamme de GPU pour stations de travail. La nouvelle variante conserve le GPU Arc Pro B65 standard avec 20 cœurs Xe2. Cependant, cela permet aux partenaires d&#x27;AIB d&#x27;utiliser des hautes…</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355460/steam-hardware-survey-rtx-5070-retakes-top-spot-as-linux-keeps-climbing" target="_blank" rel="noopener">Enquête sur le matériel Steam : le RTX 5070 reprend la première place alors que Linux continue de grimper</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Steam Hardware Survey: RTX 5070 Retakes Top Spot as Linux Keeps Climbing">EN→FR</span>
+        <p>L&#x27;enquête sur le matériel et les logiciels de Valve de novembre 2026 place la GeForce RTX 5070 à la première place, de sorte que le dernier passage du RTX 3060 en haut du classement des GPU a duré exactement un mois. À 3,68 % de tous les systèmes interrogés, et en hausse de 0,12…</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355455/amd-radeon-extends-its-ssd-write-fix-to-polaris-and-vega-with-adrenalin-26-12-1" target="_blank" rel="noopener">AMD Radeon étend son correctif d&#x27;écriture SSD à Polaris et Vega avec Adrenalin 26.12.1</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD Radeon Extends Its SSD Write Fix to Polaris and Vega with Adrenalin 26.12.1">EN→FR</span>
+        <p>AMD a déployé son correctif pour le fameux bug d&#x27;écriture SSD sur de plus en plus de gammes de cartes graphiques, et la dernière mise à jour d&#x27;Adrenalin inclut désormais les familles Polaris et Vega. Le nouveau package Adrenalin 26.12.1 d&#x27;AMD pour son…</p>
+        <span class="src">TechPowerUp — 3 décembre 2026</span>
+      </li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ CPU ============ -->
   <section id="cpu">
-    <h2>🧠 CPU &amp; Plateformes</h2>
+    <h2>🧠 CPU &amp; Plateformes <span class="tag">8 news · 7 derniers jours</span></h2>
     <div class="cat">
       <figure>
-        <img src="assets/img/cpu_5800x3d.jpg" alt="Processeur AMD Ryzen">
-        <figcaption>AMD enchaîne les jalons : Zen 6 LP confirmé, datacenter devant Intel. Image : Tom's Hardware.</figcaption>
+        <a href="https://www.tomshardware.fr/amd-mise-encore-sur-zen-4-avec-ces-ryzen-8000-pour-pc-de-bureau/" target="_blank" rel="noopener"><img src="https://www.tomshardware.fr/content/uploads/sites/3/2026/12/amd-ryzen-8000-series_1600x900.jpg" alt="AMD mise encore sur Zen 4 avec ces Ryzen 8000 pour PC de bureau" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/img/cpu_5800x3d.jpg'"></a>
+        <figcaption>AMD mise encore sur Zen 4 avec ces Ryzen 8000 pour PC de bureau — image : Tom&#x27;s Hardware FR</figcaption>
       </figure>
       <ul class="news">
-        <li>
-          <b>Zen 6 LP : des cœurs basse conso pour les tâches de fond</b>
-          <p>Version condensée et sous-cadencée du Zen 6C (mêmes jeux d'instructions, SMT conservé, 512 Ko de L2 + 2 Mo de L3), le cœur LP vise l'autonomie des laptops, les APU de consoles portables et les SoC « Medusa ». AMD adopte ainsi une architecture à trois classes de cœurs, comme Intel.</p>
-          <span class="src">Sources : <a href="https://www.tomshardware.com/pc-components/cpus/amd-confirms-low-power-cpu-cores-in-linux-kernel-patch-zen-6-chips-could-follow-in-intels-footsteps-with-new-core-type-for-background-tasks" target="_blank" rel="noopener">Tom's Hardware</a> · <a href="https://wccftech.com/amd-zen-6-new-low-power-core-beyond-zen-6-and-zen-6c/" target="_blank" rel="noopener">Wccftech</a></span>
-        </li>
-        <li class="rumeur">
-          <b>PS6 portable : les cœurs Zen 6 LP relancent les rumeurs de l'APU « Canis »</b> <span class="badge rumeur">Rumeur</span>
-          <p>La découverte des cœurs LP dans le noyau Linux colle avec les fuites sur l'APU de la future PlayStation 6 portable et des prochaines Xbox — rien d'officiel côté Sony/Microsoft à ce stade.</p>
-          <span class="src">Source : <a href="https://www.tweaktown.com/news/112428/amd-zen-6-lp-cores-spotted-power-efficient-cores-back-up-ps6-portable-rumors/index.html" target="_blank" rel="noopener">TweakTown</a></span>
-        </li>
-        <li>
-          <b>Steam : AMD à moins de 9 points d'Intel chez les joueurs</b>
-          <p>Le sondage de juin confirme la remontée continue des Ryzen dans les PC des joueurs, pendant qu'en datacenter AMD vient de passer devant Intel en chiffre d'affaires trimestriel (5,8 Md$ vs 5,1 Md$).</p>
-          <span class="src">Sources : <a href="https://www.thefpsreview.com/2026/07/06/steam-hardware-survey-june-2026-a-laptop-gpu-just-topped-the-chart-for-the-first-time/" target="_blank" rel="noopener">The FPS Review</a> · <a href="https://www.cnbc.com/2026/06/30/ai-chip-rally-in-q2-adds-2-trillion-in-value-to-micron-intel-amd-.html" target="_blank" rel="noopener">CNBC</a></span>
-        </li>
-        <li class="rumeur">
-          <b>Intel 18A : des rendements rentables pas avant fin 2026, voire 2027</b> <span class="badge rumeur">Rumeur crédible</span>
-          <p>Des rapports évoquent des rendements du process 18A encore insuffisants pour être profitables — l'un des déclencheurs de la correction boursière d'Intel début juillet, et un point à suivre pour Nova Lake.</p>
-          <span class="src">Source : <a href="https://phemex.com/blogs/intel-stock-crash-18a-delay-amd-data-center-surge" target="_blank" rel="noopener">Phemex/rapports de presse</a></span>
-        </li>
+      <li>
+        <b><a href="https://www.tomshardware.fr/amd-mise-encore-sur-zen-4-avec-ces-ryzen-8000-pour-pc-de-bureau/" target="_blank" rel="noopener">AMD mise encore sur Zen 4 avec ces Ryzen 8000 pour PC de bureau</a></b>
+        <p>AMD décline ses Ryzen 8000 en versions PRO destinées aux PC d’entreprise. En haut de la gamme, le Ryzen 7 associe huit cœurs Zen 4, un circuit graphique Radeon 780M et un accélérateur dédié à l’IA.</p>
+        <span class="src">Tom&#x27;s Hardware FR — 2 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu" target="_blank" rel="noopener">AMD lance de nouveaux APU Ryzen 8000 pour le socket AM5</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD launches new Ryzen 8000 APUs for the AM5 socket">EN→FR</span>
+        <p>AMD étend sa gamme Ryzen 8000 avec plusieurs nouveaux modèles d&#x27;APU qui ajoutent un NPU aux processeurs de bureau sur socket.</p>
+        <span class="src">Tom&#x27;s Hardware — 1 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support" target="_blank" rel="noopener">Les processeurs Intel Nova Lake ne nécessiteront pas de nouveau refroidisseur de processeur</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel’s Nova Lake processors will not require new CPU cooler">EN→FR</span>
+        <p>Les puces Intel de nouvelle génération nécessiteront une nouvelle carte mère, mais les fabricants confirment que les refroidisseurs existants compatibles LGA 1851 prendront en charge Nova Lake.</p>
+        <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355458/amds-new-ryzen-5-7525u-brings-handheld-z2-a-silicon-to-laptops" target="_blank" rel="noopener">Le nouveau Ryzen 5 7525U d&#x27;AMD apporte le silicium portable Z2 A aux ordinateurs portables</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD&#x27;s New Ryzen 5 7525U Brings Handheld Z2 A Silicon to Laptops">EN→FR</span>
+        <p>AMD a répertorié le Ryzen 5 7525U sur son site Web sans annonce. Il est construit sur Zen 2, ce qui est intéressant puisque cette architecture a 7 ans à ce stade. La puce possède 4 cœurs et 8 threads, avec une base de 2,8 GHz…</p>
+        <span class="src">TechPowerUp — 3 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355393/amd-expands-ryzen-8000-with-ryzen-7-8695g-and-six-more-zen-4-skus" target="_blank" rel="noopener">AMD étend Ryzen 8000 avec Ryzen 7 8695G et six autres SKU Zen 4</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD Expands Ryzen 8000 With Ryzen 7 8695G and Six More Zen 4 SKUs">EN→FR</span>
+        <p>AMD a ajouté sept nouveaux SKU à la famille d&#x27;ordinateurs de bureau Ryzen 8000 sur le socket AM5. Les nouvelles entrées sont toutes construites sur le même silicium Zen 4 « Phoenix » que la gamme originale Ryzen 8000G du début 2024. Les pages produits sont désormais en ligne pour…</p>
+        <span class="src">TechPowerUp — 1 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355501/minisforum-swaps-out-ryzen-ai-max-pro-495-and-drops-price-on-ryzen-ai-max-495-mini-pc" target="_blank" rel="noopener">Minisforum remplace le Ryzen AI Max+ Pro 495 et baisse le prix du mini PC Ryzen AI Max+ 495</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Minisforum Swaps Out Ryzen AI Max+ Pro 495 and Drops Price on Ryzen AI Max+ 495 Mini PC">EN→FR</span>
+        <p>Le mini PC Minisforum MS-S1 Max est disponible avec l&#x27;AMD Ryzen AI Max+ Pro 495 depuis la mi-octobre, avec un prix sur ce modèle avec 192 Go de mémoire unifiée et un SSD de 2 To atteignant 7 399 $. Cependant, le mini…</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
+      </li>
+      <li class="rumeur">
+        <b><a href="https://www.techpowerup.com/355495/intel-raptor-lake-next-reportedly-set-to-launch-alongside-nova-lake-s" target="_blank" rel="noopener">Intel &quot;Raptor Lake Next&quot; serait sur le point d&#x27;être lancé aux côtés de Nova Lake-S</a></b> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel &quot;Raptor Lake Next&quot; Reportedly Set to Launch Alongside Nova Lake-S">EN→FR</span>
+        <p>Nous entendons parler de la gamme &quot;Raptor Lake Next&quot; d&#x27;Intel depuis un certain temps déjà, qui devrait coexister avec la gamme d&#x27;ordinateurs de bureau &quot;Nova Lake-S&quot;. Maintenant, Jaykihn, le leaker fiable d&#x27;Intel, affirme que Raptor Lake Next est en fait en train de...</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355394/msi-teases-mag-z990-tomahawk-motherboard-for-intel-nova-lake" target="_blank" rel="noopener">MSI présente la carte mère MAG Z990 Tomahawk pour Intel Nova Lake</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : MSI Teases MAG Z990 Tomahawk Motherboard for Intel Nova Lake">EN→FR</span>
+        <p>Les processeurs de bureau Intel Nova Lake-S approchent à grands pas, car Intel a même commencé à les teaser officiellement pour le CES 2027. MSI semble avoir sauté le pas en officialisant sa carte mère MAG Z990 Tomahawk WIFI7 avec un …</p>
+        <span class="src">TechPowerUp — 2 décembre 2026</span>
+      </li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ MÉMOIRE ============ -->
   <section id="memoire">
-    <h2>💾 Stockage &amp; Mémoire</h2>
+    <h2>💾 Stockage &amp; Mémoire <span class="tag">8 news · 7 derniers jours</span></h2>
     <div class="cat">
       <figure>
-        <img src="assets/img/ram_ddr5_prix.jpg" alt="Modules de mémoire DDR5 — flambée des prix">
-        <figcaption>La crise des prix DDR5/SSD se poursuit au T3. Image : HardwareCooking.</figcaption>
+        <a href="https://www.clubic.com/actualite-642904-ymtc-va-depasser-sk-hynix-dans-la-production-de-nand-d-ici-fin-2027.html" target="_blank" rel="noopener"><img src="https://pic.clubic.com/v1/images/2444884/raw" alt="YMTC va dépasser SK Hynix dans la production de NAND d’ici fin 2027" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/img/ram_ddr5_prix.jpg'"></a>
+        <figcaption>YMTC va dépasser SK Hynix dans la production de NAND d’ici fin 2027 — image : Clubic</figcaption>
       </figure>
       <ul class="news">
-        <li>
-          <b>Gartner : +130 % sur DRAM + SSD d'ici fin 2026, PC +17 %</b>
-          <p>Le cabinet anticipe un quasi-triplement cumulé des coûts mémoire/stockage, qui renchérirait le PC moyen de 17 % et ferait reculer les livraisons mondiales de 10,4 %. L'IA capte désormais 60-70 % de la production de DRAM.</p>
-          <span class="src">Source : <a href="https://www.techtimes.com/articles/317872/20260605/ram-prices-2026-buy-now-wait-gartner-forecasts-130-memory-cost-surge.htm" target="_blank" rel="noopener">TechTimes</a></span>
-        </li>
-        <li>
-          <b>SSD : la hausse gagne toutes les capacités</b>
-          <p>Aux États-Unis : ~65 $ le 1 To (+10 $), ~240 $ le 2 To, ~400 $ le 4 To. L'accalmie observée début juillet est jugée temporaire ; la volatilité devrait durer tout 2026.</p>
-          <span class="src">Sources : <a href="https://www.tomshardware.com/pc-components/ram/ram-price-index-2026-lowest-price-on-ddr5-and-ddr4-memory-of-all-capacities" target="_blank" rel="noopener">Tom's Hardware</a> · <a href="https://www.noobfeed.com/news/gpu-ram-ssd-price-2026" target="_blank" rel="noopener">NoobFeed</a></span>
-        </li>
-        <li>
-          <b>DDR5 : la Chine (CXMT) progresse, Lexar annonce des kits 7600 MT/s</b>
-          <p>La mémoire chinoise CXMT continue de monter en gamme pendant que Lexar introduit des kits DDR5-7600. De son côté, Framework a dû réajuster ses tarifs mémoire/stockage face au marché volatil.</p>
-          <span class="src">Sources : <a href="https://www.cowcotland.com/news/" target="_blank" rel="noopener">Cowcotland</a> · <a href="https://frame.work/blog/updates-on-memory-pricing-and-navigating-the-volatile-memory-market" target="_blank" rel="noopener">Framework</a></span>
-        </li>
+      <li>
+        <b><a href="https://www.clubic.com/actualite-642904-ymtc-va-depasser-sk-hynix-dans-la-production-de-nand-d-ici-fin-2027.html" target="_blank" rel="noopener">YMTC va dépasser SK Hynix dans la production de NAND d’ici fin 2027</a></b>
+        <p>Si la DRAM est dans tous les esprits, la production de mémoire NAND (ou flash) est un autre élément crucial pour l&#x27;industrie informatique. Un élément qui n&#x27;échappe pas à la montée en puissance des acteurs chinois.</p>
+        <span class="src">Clubic — 5 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355474/ymtc-set-to-surpass-sk-hynix-in-nand-production-by-the-end-of-2027" target="_blank" rel="noopener">YMTC s&#x27;apprête à surpasser SK hynix dans la production NAND d&#x27;ici la fin de 2027</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : YMTC Set to Surpass SK hynix in NAND Production by the End of 2027">EN→FR</span>
+        <p>Le géant chinois de la fabrication de stockage YMTC devrait dépasser SK hynix dans la production de NAND Flash d&#x27;ici le quatrième trimestre 2027, selon les médias sud-coréens citant les données de la société de recherche Omdia. Ce changement est attribué à…</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review" target="_blank" rel="noopener">Test du SSD Kioxia CD9P-R 7,68 To : performances Gen 5 à toute épreuve pour les serveurs gourmands en lecture</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers">EN→FR</span>
+        <p>Le SSD du centre de données Kioxia CD9P-R 7,68 To E3.S dépasse ses vitesses nominales et maintient un taux d&#x27;écriture stable, bien que le plafond d&#x27;écritures séquentielles soit proche de 7,2 Go/s.</p>
+        <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355478/v-color-launches-exclusive-gbs-lighting-control-with-single-module-up-to-128gb-ddr5-8000-oc-rdimm-for-workstation" target="_blank" rel="noopener">V-Color lance un contrôle d&#x27;éclairage GBS exclusif avec un module unique jusqu&#x27;à 128 Go DDR5-8000 OC RDIMM pour station de travail</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : V-Color Launches Exclusive GBS Lighting Control with Single-Module Up to 128GB DDR5-8000 OC RDIMM for Workstation">EN→FR</span>
+        <p>V-Color a annoncé aujourd&#x27;hui l&#x27;extension de sa gamme de mémoire pour stations de travail DDR5 OC RDIMM GBS, introduisant des capacités allant jusqu&#x27;à 128 Go par module et des préréglages exclusifs GBS Lighting conçus spécifiquement pour les stations de travail professionnelles.…</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355429/nand-suppliers-post-record-quarter-as-consumer-prices-start-to-slip" target="_blank" rel="noopener">Les fournisseurs NAND enregistrent un trimestre record alors que les prix à la consommation commencent à baisser</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : NAND Suppliers Post Record Quarter as Consumer Prices Start to Slip">EN→FR</span>
+        <p>Les fabricants de NAND auraient expédié seulement 6 % de bits en plus au troisième trimestre 2026, mais leurs revenus ont grimpé de 23 % pour atteindre un sommet trimestriel sans précédent, selon de nouvelles données de Counterpoint Research. Les prix ont fait tout le gros du travail, car…</p>
+        <span class="src">TechPowerUp — 3 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0" target="_blank" rel="noopener">Feuilles de route des SSD d&#x27;entreprise examinées : qui a daté les disques de 512 To et 100 millions d&#x27;IOPS</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS">EN→FR</span>
+        <p>Où en sont les feuilles de route SSD des grandes entreprises en termes de capacité et de vitesse, des fabricants de NAND à DapuStor, Phison et FADU, date par date.</p>
+        <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355448/owc-announces-owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-and-docking-solution" target="_blank" rel="noopener">OWC annonce la solution de stockage et d&#x27;accueil RAID Thunderbolt 5 à deux baies OWC ThunderBay</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : OWC Announces OWC ThunderBay Dual, Two-Bay Thunderbolt 5 RAID Storage and Docking Solution">EN→FR</span>
+        <p>Other World Computing (OWC), un leader de confiance en matière de stockage, de mémoire, de connectivité, de logiciels et d&#x27;accessoires hautes performances qui permet aux professionnels de la création et des affaires d&#x27;optimiser les performances, d&#x27;améliorer la fiabilité et…</p>
+        <span class="src">TechPowerUp — 3 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review" target="_blank" rel="noopener">Test du HighPoint Rocket 7602L : vitesse de la carte mère pour deux SSD Gen5, plus RAID amorçable</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : HighPoint Rocket 7602L Review: Motherboard speed for two Gen5 SSDs, plus bootable RAID">EN→FR</span>
+        <p>Le Rocket 7602L de HighPoint transporte deux SSD Gen5 M.2 NVMe avec RAID amorçable, refroidissement actif et surveillance USB-C pour 299 $.</p>
+        <span class="src">Tom&#x27;s Hardware — 2 décembre 2026</span>
+      </li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ ÉCRANS ============ -->
   <section id="ecrans">
-    <h2>🖥️ Périphériques &amp; Écrans</h2>
+    <h2>🖥️ Périphériques &amp; Écrans <span class="tag">8 news · 7 derniers jours</span></h2>
     <div class="cat">
       <figure>
-        <img src="assets/img/ecran_rog_pg32ucwm.png" alt="Moniteur OLED gaming">
-        <figcaption>La vague OLED 2026 s'accélère : ASUS, Alienware, LG et Samsung. Image : ASUS.</figcaption>
+        <a href="https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review" target="_blank" rel="noopener"><img src="https://cdn.mos.cms.futurecdn.net/eWrpHSDidjEoNvSWe5XTyR-1920-80.jpg" alt="Test du moniteur de jeu Gigabyte MO32U24 4K OLED : couleurs, luminosité, vitesse et valeur impressionnantes" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/img/ecran_rog_pg32ucwm.png'"></a>
+        <figcaption>Test du moniteur de jeu Gigabyte MO32U24 4K OLED : couleurs, luminosité, vitesse et valeur impressionnantes — image : Tom&#x27;s Hardware</figcaption>
       </figure>
       <ul class="news">
-        <li>
-          <b>Alienware lance un 39" 5K OLED (AW3926QW) et un 34" QD-OLED 280 Hz</b>
-          <p>Premier moniteur gaming 39 pouces 5K OLED à technologie RGB stripe selon Dell. Disponibilité fin juin sur certains marchés asiatiques, Amérique du Nord et Europe à l'automne.</p>
-          <span class="src">Source : <a href="https://videocardz.com/newz/alienware-launches-39-inch-5k-oled-and-34-inch-280hz-qd-oled-gaming-monitors" target="_blank" rel="noopener">VideoCardz</a></span>
-        </li>
-        <li>
-          <b>LG UltraGear evo 27GM950B : précommandes ouvertes le 29 juin</b>
-          <p>Le nouvel OLED 27" de LG a ouvert ses précommandes en Espagne le 29 juin ; le reste de l'Europe suivra à partir du 13 juillet.</p>
-          <span class="src">Source : <a href="https://www.flatpanelshd.com/news.php?subaction=showfull&amp;id=1767877243" target="_blank" rel="noopener">FlatpanelsHD</a></span>
-        </li>
-        <li>
-          <b>Samsung : les ViewFinity S8 arrivent en juillet, après le premier 6K gaming</b>
-          <p>Samsung déploie sa gamme 2026 : moniteurs ViewFinity S8 attendus ce mois-ci, dans la foulée du premier moniteur gaming 6K du marché (Odyssey), compatible G-SYNC.</p>
-          <span class="src">Source : <a href="https://news.samsung.com/global/samsung-launches-next-gen-odyssey-gaming-and-viewfinity-monitors-including-industrys-first-6k-gaming-monitor" target="_blank" rel="noopener">Samsung Newsroom</a></span>
-        </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review" target="_blank" rel="noopener">Test du moniteur de jeu Gigabyte MO32U24 4K OLED : couleurs, luminosité, vitesse et valeur impressionnantes</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value">EN→FR</span>
+        <p>Le Gigabyte MO32U24 offre vitesse, couleur, luminosité et valeur dans une mesure égale. Il s’agit d’un QD-OLED de 32 pouces avec une résolution 4K, 240 Hz, Adaptive-Sync, HDR10, DisplayHDR 500 et une large gamme de couleurs.</p>
+        <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355415/gamesir-announces-nova-lite-2-controllers-lineup-in-new-colorways" target="_blank" rel="noopener">GameSir annonce la gamme de contrôleurs Nova Lite 2 dans de nouveaux coloris</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : GameSir Announces Nova Lite 2 Controllers Lineup in New Colorways">EN→FR</span>
+        <p>Découvrez le GameSir Nova 2 Lite dans une nouvelle gamme de coloris vibrants. Doté de sticks GameSir Hall Effect, de déclencheurs Hall Effect à deux étages, d&#x27;un taux d&#x27;interrogation de 1 000 Hz, d&#x27;un D-pad circulaire mécanique et de deux boutons arrière macro, il…</p>
+        <span class="src">TechPowerUp — 2 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355410/hator-launches-the-phoenix-3-wireless-and-hypergang-3-evo-wireless-gaming-headsets" target="_blank" rel="noopener">Hator lance les casques de jeu sans fil Phoenix 3 Wireless et Hypergang 3 EVO</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Hator Launches the Phoenix 3 Wireless and Hypergang 3 EVO Wireless Gaming Headsets">EN→FR</span>
+        <p>Hator Gaming B.V., une marque de jeux pionnière fièrement née en Ukraine, a annoncé aujourd&#x27;hui la livraison d&#x27;une superbe gamme de casques de jeu sans fil avancés dotés de fonctionnalités de nouvelle génération, d&#x27;un son haute résolution et de performances…</p>
+        <span class="src">TechPowerUp — 2 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/peripherals/controllers-gamepads/gift-razers-wolverine-v3-pro-wireless-controller-for-less-than-half-price-woots-unbelievable-usd87-deal-strikes-56-percent-off-msrp" target="_blank" rel="noopener">Offrez la manette sans fil Wolverine V3 Pro de Razer à moins de la moitié du prix</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Gift Razer&#x27;s Wolverine V3 Pro wireless controller for less than half price">EN→FR</span>
+        <p>Procurez-vous le contrôleur à effet Hall sans fil Wolverine V3 Pro de Razer pour seulement 87 $ chez Woot</p>
+        <span class="src">Tom&#x27;s Hardware — 2 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355346/openmouse-open-source-mouse-and-keyboard-utility-gets-standalone-desktop-app" target="_blank" rel="noopener">L&#x27;utilitaire open source de souris et de clavier OpenMouse obtient une application de bureau autonome</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : OpenMouse Open-Source Mouse and Keyboard Utility Gets Standalone Desktop App">EN→FR</span>
+        <p>OpenMouse, l&#x27;utilitaire open source de configuration de souris et de clavier basé sur un navigateur et lancé en août, a été officiellement lancé en tant qu&#x27;application de bureau autonome, donnant officiellement aux utilisateurs le choix entre ouvrir un Chromium…</p>
+        <span class="src">TechPowerUp — 3 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355412/epomaker-reveals-hit-arcade-controller-with-silent-he-switches" target="_blank" rel="noopener">Epomaker révèle le contrôleur HIT Arcade avec des commutateurs HE silencieux</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Epomaker Reveals HIT Arcade Controller With Silent HE Switches">EN→FR</span>
+        <p>S&#x27;appuyant sur sa liste apparemment toujours croissante de périphériques de jeu et de productivité, Epomaker vient de dévoiler le contrôleur d&#x27;arcade HIT conçu autour des jeux de combat. Le contrôleur présente une disposition sans levier, remplaçant le…</p>
+        <span class="src">TechPowerUp — 2 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355363/samsung-display-to-supply-qd-oled-panels-to-eizo" target="_blank" rel="noopener">Samsung Display va fournir des panneaux QD-OLED à EIZO</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Samsung Display to Supply QD-OLED Panels to EIZO">EN→FR</span>
+        <p>Samsung Display a annoncé aujourd&#x27;hui qu&#x27;il fournirait ses panneaux QD-OLED de 31,5 pouces à EIZO, un fabricant japonais réputé pour ses moniteurs professionnels offrant une qualité d&#x27;image exceptionnelle sur le marché. Le panneau doit être…</p>
+        <span class="src">TechPowerUp — 1 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355340/endgame-gear-reveals-el1-peculiar-asymmetrical-gaming-mouse-with-48-g-weight" target="_blank" rel="noopener">Endgame Gear révèle EL1 : une souris de jeu asymétrique particulière avec un poids de 48 g</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Endgame Gear Reveals EL1: Peculiar Asymmetrical Gaming Mouse with 48 g Weight">EN→FR</span>
+        <p>Endgame Gear a discrètement dévoilé la forme EL1, la première souris gaming ergonomique asymétrique de la marque. L&#x27;EL1 coûterait 79,99 $ sur la boutique en ligne Endgame Gear, mais il est en rupture de stock au moment de la rédaction.…</p>
+        <span class="src">TechPowerUp — 30 novembre 2026</span>
+      </li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ DRIVERS & SÉCURITÉ ============ -->
-  <section id="drivers">
-    <h2>🛠️ Logiciels, Drivers &amp; Sécurité</h2>
+  <section id="logiciel">
+    <h2>🛠️ Logiciels, Drivers &amp; Sécurité <span class="tag">8 news · 7 derniers jours</span></h2>
+    <div class="cat">
+      <figure>
+        <a href="https://www.clubic.com/actualite-642892-une-faille-critique-dans-le-noyau-linux-remonte-a-2006.html" target="_blank" rel="noopener"><img src="https://pic.clubic.com/v1/images/2484442/raw" alt="Une faille du noyau Linux laisse passer du trafic IPv6 depuis 2006" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.closest('figure,a').style.display='none'"></a>
+        <figcaption>Une faille du noyau Linux laisse passer du trafic IPv6 depuis 2006 — image : Clubic</figcaption>
+      </figure>
+      <ul class="news">
+      <li>
+        <b><a href="https://www.clubic.com/actualite-642892-une-faille-critique-dans-le-noyau-linux-remonte-a-2006.html" target="_blank" rel="noopener">Une faille du noyau Linux laisse passer du trafic IPv6 depuis 2006</a></b>
+        <p>Depuis janvier 2006, une faille du noyau Linux peut laisser passer à travers le pare-feu du trafic IPv6 qu&#x27;il devrait bloquer. Red Hat la note 9,1 sur 10, et les développeurs du noyau l&#x27;ont corrigée dans toutes leurs branches…</p>
+        <span class="src">Clubic — 5 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.01net.com/actualites/linux-une-faille-de-securite-presente-depuis-21-ans-vient-detre-decouverte.html" target="_blank" rel="noopener">Linux : une faille de sécurité présente depuis 21 ans vient d’être découverte</a></b>
+        <p>Une faille de sécurité critique présente depuis 2006 vient d’être découverte dans le noyau Linux. Cette brèche, qui touche un composant réseau du système d’exploitation, pourrait permettre à un attaquant de contourner le pare-feu…</p>
+        <span class="src">01net — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355376/nvidia-geforce-621-47-whql-game-ready-drivers-released" target="_blank" rel="noopener">Sortie des pilotes NVIDIA GeForce 621.47 WHQL Game Ready</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : NVIDIA GeForce 621.47 WHQL Game Ready Drivers Released">EN→FR</span>
+        <p>NVIDIA a publié aujourd&#x27;hui la dernière version des pilotes GeForce Game Ready, la version 621.47. Avec cette mise à jour, NVIDIA apporte la prise en charge Game Ready pour Path of Exile 2, Rayman Legends Retold et Assetto Corsa EVO. Le chauffeur aussi…</p>
+        <span class="src">TechPowerUp — 1 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.clubic.com/actualite-642787-windows-11-microsoft-fait-le-menage-dans-ses-pilotes-usb-vos-anciens-peripheriques-sont-ils-menaces.html" target="_blank" rel="noopener">Windows 11 : Microsoft fait le ménage dans ses pilotes USB, vos anciens périphériques sont-ils menacés ?</a></b>
+        <p>Microsoft annonce l&#x27;arrêt du développement de plusieurs composants historiques de Windows, dont certains remontent aux premières générations de l&#x27;USB. Une décision qui soulève la question de la compatibilité du système avec nos…</p>
+        <span class="src">Clubic — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.01net.com/actualites/toutes-forteresses-deviendront-chateaux-paille-failles-pannes-piratages-pourquoi-internet-vacille.html" target="_blank" rel="noopener">« Toutes les forteresses deviendront des châteaux de paille » : failles, pannes, piratages… pourquoi Internet vacille</a></b>
+        <p>Messageries mondiales coupées, avions cloués au sol, gouvernements visés par des pirates, failles critiques débusquées… Depuis la mi-octobre, les crises numériques s’enchaînent à un rythme effréné. Interrogés par 01net, des…</p>
+        <span class="src">01net — 5 décembre 2026</span>
+      </li>
+      <li class="rumeur">
+        <b><a href="https://www.01net.com/actualites/cyberattaque-chu-bordeaux-donnees-patients-derobees-serie-noire-continue.html" target="_blank" rel="noopener">Fuite massive de données médicales : près de 4 millions de Français touchés par le hack du CHU de Bordeaux</a></b> <span class="badge rumeur">Rumeur</span>
+        <p>Le CHU de Bordeaux confirme que des données d’identité et de santé ont été publiées sur le dark web après une cyberattaque. Selon un bilan provisoire de l’hôpital, près de quatre millions de personnes sont concernées. Des numéros…</p>
+        <span class="src">01net — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355470/microsoft-traces-windows-11-boot-failures-to-an-outdated-disc-burning-driver" target="_blank" rel="noopener">Microsoft trace les échecs de démarrage de Windows 11 jusqu&#x27;à un pilote de gravure de disque obsolète</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Microsoft Traces Windows 11 Boot Failures to an Outdated Disc-Burning Driver">EN→FR</span>
+        <p>Microsoft a confirmé que les mises à jour de Windows 11 publiées à partir du 28 octobre, à commencer par l&#x27;aperçu KB5127936, peuvent laisser les systèmes concernés redémarrer encore et encore, bloqués sur le logo Windows ou passer en mode automatique…</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.techpowerup.com/355449/fornite-on-linux-now-in-beta-steam-deck-still-not-supported-but-ball-is-in-valves-court" target="_blank" rel="noopener">Fornite sur Linux maintenant en version bêta, Steam Deck n&#x27;est toujours pas pris en charge mais &quot;la balle est dans le camp de Valve&quot;</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Fornite on Linux Now in Beta, Steam Deck Still Not Supported but &quot;Ball Is in Valve&#x27;s Court&quot;">EN→FR</span>
+        <p>Après avoir révélé son intention d&#x27;amener Fortnite sur Linux et publié plus tard les exigences et la compatibilité de l&#x27;EAC pour Linux v2, Epic Games a officiellement annoncé dans un article de blog que Fortnite est jouable sur Linux en utilisant Proton…</p>
+        <span class="src">TechPowerUp — 3 décembre 2026</span>
+      </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="marche">
+    <h2>🏢 Entreprises &amp; Marché <span class="tag">8 news · 7 derniers jours</span></h2>
+    <div class="cat">
+      <figure>
+        <a href="https://www.clubic.com/actualite-642859-moins-de-pc-vendus-en-2027-tant-mieux-pour-les-serveurs-repond-amd.html" target="_blank" rel="noopener"><img src="https://pic.clubic.com/v1/images/2440540/raw" alt="Moins de PC vendus en 2027 ? Tant mieux pour les serveurs, répond AMD" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.closest('figure,a').style.display='none'"></a>
+        <figcaption>Moins de PC vendus en 2027 ? Tant mieux pour les serveurs, répond AMD — image : Clubic</figcaption>
+      </figure>
+      <ul class="news">
+      <li>
+        <b><a href="https://www.clubic.com/actualite-642859-moins-de-pc-vendus-en-2027-tant-mieux-pour-les-serveurs-repond-amd.html" target="_blank" rel="noopener">Moins de PC vendus en 2027 ? Tant mieux pour les serveurs, répond AMD</a></b>
+        <p>Le directeur technique d’AMD prévoit un recul des ventes de PC l’an prochain, la faute à la crise de la mémoire. Et il y voit un avantage : plus de RAM disponible pour les serveurs. Les joueurs apprécieront.</p>
+        <span class="src">Clubic — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.01net.com/actualites/face-a-nvidia-la-france-et-les-pays-bas-degainent-leur-serveur-dia-souverain.html" target="_blank" rel="noopener">Face à Nvidia, la France et les Pays-Bas dégainent leur serveur d’IA souverain</a></b>
+        <p>Un processeur français, quatre accélérateurs néerlandais et une promesse : libérer l&#x27;Europe des puces américaines pour ses données sensibles. Sous le capot, la machine joue pourtant dans la catégorie d&#x27;une carte Nvidia sortie il…</p>
+        <span class="src">01net — 5 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.fr/nvidia-avait-besoin-du-feu-vert-de-pekin-pour-racheter-mellanox-un-elu-americain-revele-ce-qui-aurait-ete-promis/" target="_blank" rel="noopener">Nvidia avait besoin du feu vert de Pékin pour racheter Mellanox, un élu américain révèle ce qui aurait été promis</a></b>
+        <p>En rachetant Mellanox pour 7 milliards de dollars, Nvidia a mis la main sur un savoir-faire réseau devenu central pour ses centres de données. Un élu américain affirme aujourd’hui que le feu vert de Pékin aurait été obtenu en…</p>
+        <span class="src">Tom&#x27;s Hardware FR — 3 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm" target="_blank" rel="noopener">TSMC inaugure la cinquième usine de fabrication de puces en Arizona</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : TSMC breaks ground on fifth Arizona chipmaking plant">EN→FR</span>
+        <p>Taiwan Semiconductor Manufacturing Company (TSMC) a inauguré vendredi la construction de sa cinquième usine de fabrication de puces en Arizona, rapportent CNBC et Associated Press. Le président Donald Trump a rejoint les principaux dirigeants technologiques, dont l&#x27;ancien Apple…</p>
+        <span class="src">The Verge — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned" target="_blank" rel="noopener">Les sénateurs américains interrogent Jensen Huang sur la contrebande de puces lors d&#x27;une audience brutale</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : US senators grill Jensen Huang on chip smuggling during brutal hearing">EN→FR</span>
+        <p>Jensen Huang s&#x27;est tenu devant le comité bancaire du Sénat américain alors qu&#x27;il enquêtait sur les allégations de contrebande de puces vers la Chine.</p>
+        <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered" target="_blank" rel="noopener">Les clients d&#x27;Intel Foundry réfléchissent à des investissements en actions, révèle le directeur financier</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel Foundry customers mulling equity investments, CFO reveals">EN→FR</span>
+        <p>Intel est sur le point d&#x27;augmenter sensiblement ses dépenses d&#x27;investissement pour de nouvelles capacités de production, car certains clients envisagent de réaliser des investissements en actions dans l&#x27;entreprise pour garantir leur capacité de production à l&#x27;avenir.</p>
+        <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market" target="_blank" rel="noopener">La puce Steam Deck rebadgée d&#x27;AMD commence à apparaître sur les ordinateurs portables chinois à petit budget</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops">EN→FR</span>
+        <p>Alors que Valve a du mal à stocker son Steam Deck en raison de problèmes persistants de chaîne d&#x27;approvisionnement, AMD a réédité son APU sous le nom de Ryzen 5 7525U pour les ordinateurs portables économiques.</p>
+        <span class="src">Tom&#x27;s Hardware — 4 décembre 2026</span>
+      </li>
+      <li>
+        <b><a href="https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks" target="_blank" rel="noopener">Un membre du Congrès accuse Nvidia et Trump d&#x27;avoir violé les restrictions constitutionnelles sur les frais d&#x27;exportation de GPU vers la Chine : « Ils essayaient de faire quelque chose d&#x27;illégal », déclare Gregory Meeks.</a></b> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks">EN→FR</span>
+        <p>Le démocrate Gregory Meeks se demande comment le gouvernement américain a contourné la loi pour vendre les frais des accélérateurs d&#x27;IA à la Chine alors que Nvidia a fait don de 25 milliards de dollars au projet de salle de bal de Trump à la Maison Blanche et a participé au développement de…</p>
+        <span class="src">Tom&#x27;s Hardware — 3 décembre 2026</span>
+      </li>
+      </ul>
+    </div>
+  </section>
+
+
+  <section id="rumeurs">
+    <h2>🟡 Rumeurs &amp; fuites <span class="tag">à confirmer · 7 derniers jours</span></h2>
     <ul class="news">
-      <li>
-        <b>AMD Adrenalin 26.6.4 WHQL (29 juin) : la saga Windows 10 enfin close</b>
-        <p>Quatrième pilote WHQL du mois — rare — qui corrige l'installation impossible sous Windows 10 (RX 7000+) et les crashs de jeux avec le FSR 4.1 sur RX 7000. Mise à jour recommandée pour tous les utilisateurs touchés par les 26.6.2/26.6.3.</p>
-        <span class="src">Sources : <a href="https://www.techpowerup.com/350393/amd-software-adrenalin-26-6-4-whql-drivers-released" target="_blank" rel="noopener">TechPowerUp</a> · <a href="https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-26-6-4.html" target="_blank" rel="noopener">AMD (notes 26.6.4)</a></span>
+      <li class="rumeur">
+        <b><a href="https://www.techpowerup.com/355495/intel-raptor-lake-next-reportedly-set-to-launch-alongside-nova-lake-s" target="_blank" rel="noopener">Intel &quot;Raptor Lake Next&quot; serait sur le point d&#x27;être lancé aux côtés de Nova Lake-S</a></b> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel &quot;Raptor Lake Next&quot; Reportedly Set to Launch Alongside Nova Lake-S">EN→FR</span>
+        <p>Nous entendons parler de la gamme &quot;Raptor Lake Next&quot; d&#x27;Intel depuis un certain temps déjà, qui devrait coexister avec la gamme d&#x27;ordinateurs de bureau &quot;Nova Lake-S&quot;. Maintenant, Jaykihn, le leaker fiable d&#x27;Intel, affirme que Raptor Lake Next est en fait en train de...</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
       </li>
-      <li>
-        <b>Windows 11 dépasse 70 % chez les joueurs Steam</b>
-        <p>Cap symbolique franchi dans le sondage de juin, moins d'un an après la fin du support de Windows 10 — dont la part continue de fondre malgré les programmes de mises à jour étendues.</p>
-        <span class="src">Source : <a href="https://www.thefpsreview.com/2026/07/06/steam-hardware-survey-june-2026-a-laptop-gpu-just-topped-the-chart-for-the-first-time/" target="_blank" rel="noopener">The FPS Review</a></span>
+      <li class="rumeur">
+        <b><a href="https://www.01net.com/actualites/cyberattaque-chu-bordeaux-donnees-patients-derobees-serie-noire-continue.html" target="_blank" rel="noopener">Fuite massive de données médicales : près de 4 millions de Français touchés par le hack du CHU de Bordeaux</a></b> <span class="badge rumeur">Rumeur</span>
+        <p>Le CHU de Bordeaux confirme que des données d’identité et de santé ont été publiées sur le dark web après une cyberattaque. Selon un bilan provisoire de l’hôpital, près de quatre millions de personnes sont concernées. Des numéros…</p>
+        <span class="src">01net — 4 décembre 2026</span>
       </li>
-      <li>
-        <b>Sécurité : pas de faille matérielle critique divulguée cette semaine</b>
-        <p>Aucune vulnérabilité CPU/GPU majeure publiée entre le 29 juin et le 4 juillet. Les correctifs de FP-DSS (CPU AMD, avril 2026) continuent leur déploiement via les mises à jour AGESA.</p>
-        <span class="src">Source : <a href="https://www.amd.com/en/resources/product-security.html" target="_blank" rel="noopener">AMD Product Security</a></span>
+      <li class="rumeur">
+        <b><a href="https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits" target="_blank" rel="noopener">Les fuites des fonctionnalités d&#x27;overclocking d&#x27;AMD Zen 6 &#x27;Olympic Ridge&#x27; révèlent un contrôle par chiplet et des niveaux d&#x27;horloge de cœur individuels - des fonctionnalités potentiellement importantes pour la stabilité et des limites d&#x27;overclocking plus élevées.</a></b> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Leaked AMD Zen 6 &#x27;Olympic Ridge&#x27; overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits">EN→FR</span>
+        <p>Un développeur a découvert diverses nouvelles fonctionnalités d&#x27;overclocking pour les prochains processeurs de bureau Zen 6 d&#x27;AMD, notamment le contrôle par chiplet.</p>
+        <span class="src">Tom&#x27;s Hardware — 2 décembre 2026</span>
+      </li>
+      <li class="rumeur">
+        <b><a href="https://www.techpowerup.com/355324/amd-radeon-960m-and-940m-igpu-leaked-benchmarks-reveal-promising-performance" target="_blank" rel="noopener">Les fuites des benchmarks AMD Radeon 960M et 940M iGPU révèlent des performances prometteuses</a></b> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD Radeon 960M and 940M iGPU Leaked Benchmarks Reveal Promising Performance">EN→FR</span>
+        <p>Il semble que les iGPU Radeon de nouvelle génération, qui devraient atterrir dans les prochains APU Medusa Point Ryzen AI 500, aient été mis à l&#x27;épreuve par quelqu&#x27;un ayant accès aux échantillons d&#x27;ingénierie AMD, et il semble également que…</p>
+        <span class="src">TechPowerUp — 30 novembre 2026</span>
+      </li>
+      <li class="rumeur">
+        <b><a href="https://www.techpowerup.com/355304/amd-reportedly-stops-taking-rx-7650-gre-orders-from-board-partners" target="_blank" rel="noopener">AMD aurait cessé de prendre des commandes de RX 7650 GRE auprès des partenaires du conseil d&#x27;administration</a></b> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD Reportedly Stops Taking RX 7650 GRE Orders From Board Partners">EN→FR</span>
+        <p>La Radeon RX 7650 GRE a récemment été au centre de certaines rumeurs d&#x27;arrêt, mais AMD les aurait démenties. Tout a commencé avec un rapport de Board Channels du 25 novembre, qui affirmait qu&#x27;AMD avait supprimé la puce RX 7650 GRE…</p>
+        <span class="src">TechPowerUp — 29 novembre 2026</span>
+      </li>
+      <li class="rumeur">
+        <b><a href="https://www.techpowerup.com/355494/intel-reportedly-launching-all-single-tile-nova-lake-s-chips-on-the-same-day" target="_blank" rel="noopener">Intel aurait lancé toutes les puces Nova Lake-S à tuile unique le même jour</a></b> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same Day">EN→FR</span>
+        <p>Nous avons plus d&#x27;informations sur les prochains processeurs de bureau Nova Lake-S d&#x27;Intel, qui devraient arriver au coin de la rue. Le leaker Intel fiable, Jaykihn, a publié un certain nombre de fuites aujourd&#x27;hui, et certaines d&#x27;entre elles diffèrent de ce qui…</p>
+        <span class="src">TechPowerUp — 4 décembre 2026</span>
+      </li>
+      <li class="rumeur">
+        <b><a href="https://www.techpowerup.com/355378/nvidia-rtx-60-rubin-plans-reportedly-take-shape" target="_blank" rel="noopener">Les plans NVIDIA RTX 60 &quot;Rubin&quot; prendraient forme</a></b> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : NVIDIA RTX 60 &quot;Rubin&quot; Plans Reportedly Take Shape">EN→FR</span>
+        <p>Nous n&#x27;avons pas encore beaucoup entendu parler des cartes graphiques RTX 60 &quot;Rubin&quot; de nouvelle génération de NVIDIA, à l&#x27;exception des rumeurs de septembre selon lesquelles elles ne sortiraient pas avant 2028. Les récentes discussions de l&#x27;industrie ont également évoqué une sortie en 2028.…</p>
+        <span class="src">TechPowerUp — 1 décembre 2026</span>
+      </li>
+      <li class="rumeur">
+        <b><a href="https://www.techpowerup.com/355353/qualcomm-reportedly-drops-lpddr6-support-from-the-latest-flagship-soc" target="_blank" rel="noopener">Qualcomm aurait abandonné le support LPDDR6 du dernier SoC phare</a></b> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Qualcomm Reportedly Drops LPDDR6 Support From the Latest Flagship SoC">EN→FR</span>
+        <p>Pour une raison inattendue, la rumeur dit que Qualcomm abandonnerait le support LPDDR6 de son SoC mobile phare de nouvelle génération. Selon une source de Notebookcheck, le prochain SoC SM8A75 de Qualcomm, qui devrait remplacer…</p>
+        <span class="src">TechPowerUp — 1 décembre 2026</span>
       </li>
     </ul>
   </section>
 
-  <!-- ============ VIDÉOS ============ -->
   <section id="videos">
-    <h2>🎬 Vidéos de la semaine</h2>
+    <h2>🎬 Vidéos de la semaine <span class="tag">chaînes hardware · moins de 10 jours</span></h2>
     <div class="videos">
       <div class="video-card">
-        <iframe src="https://www.youtube.com/embed/GzPN3Zpzusg" title="2026 RAM &amp; Storage Prices" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        <div class="vc-body">
-          <b>Prix RAM &amp; stockage 2026 : le point en vidéo</b>
-          <p>Une analyse vidéo de la crise des prix mémoire/SSD — le sujet qui domine l'actualité hardware depuis des semaines.</p>
-        </div>
+        <button class="yt-lite" data-id="Q8l1KqWsaMU" aria-label="Lire la vidéo : Qui essaie de sauter une mise à niveau gratuite de 5 000 $ ? - Mise à niveau technologique ultime d&#x27;AMD à 5 000 $"><img src="https://i.ytimg.com/vi/Q8l1KqWsaMU/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play">▶</span></button>
+        <div class="vc-body"><b>Qui essaie de sauter une mise à niveau gratuite de 5 000 $ ? - Mise à niveau technologique ultime d&#x27;AMD à 5 000 $</b><p>Linus Tech Tips — 3 décembre 2026 · <a href="https://www.youtube.com/watch?v=Q8l1KqWsaMU" target="_blank" rel="noopener">Ouvrir sur YouTube</a></p></div>
       </div>
       <div class="video-card">
-        <iframe src="https://www.youtube.com/embed/3cFi5Tj8684" title="2026 CPU Launches! AMD, Intel &amp; NVIDIA: Buy Now or Wait?" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        <div class="vc-body">
-          <b>Lancements CPU 2026 : acheter maintenant ou attendre ?</b>
-          <p>Le point sur les calendriers Zen 6 / Nova Lake / N1X — à recouper avec la confirmation des cœurs Zen 6 LP cette semaine.</p>
-        </div>
+        <button class="yt-lite" data-id="ou2hxM9-zIE" aria-label="Lire la vidéo : HW News - NVIDIA &quot;est compromis&quot;, les médias grand public s&#x27;en prennent à l&#x27;histoire de Jensen, ASUS : 8 Go de RAM &quot;assez&quot;"><img src="https://i.ytimg.com/vi/ou2hxM9-zIE/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play">▶</span></button>
+        <div class="vc-body"><b>HW News - NVIDIA &quot;est compromis&quot;, les médias grand public s&#x27;en prennent à l&#x27;histoire de Jensen, ASUS : 8 Go de RAM &quot;assez&quot;</b><p>Gamers Nexus — 3 décembre 2026 · <a href="https://www.youtube.com/watch?v=ou2hxM9-zIE" target="_blank" rel="noopener">Ouvrir sur YouTube</a></p></div>
+      </div>
+      <div class="video-card">
+        <button class="yt-lite" data-id="mFbO8RIJNWQ" aria-label="Lire la vidéo : AM4 contre AM5, la mise à niveau en vaut-elle la peine ? Benchmarks de jeu"><img src="https://i.ytimg.com/vi/mFbO8RIJNWQ/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play">▶</span></button>
+        <div class="vc-body"><b>AM4 contre AM5, la mise à niveau en vaut-elle la peine ? Benchmarks de jeu</b><p>Hardware Unboxed — 2 décembre 2026 · <a href="https://www.youtube.com/watch?v=mFbO8RIJNWQ" target="_blank" rel="noopener">Ouvrir sur YouTube</a></p></div>
+      </div>
+      <div class="video-card">
+        <button class="yt-lite" data-id="jNeqh_6-knM" aria-label="Lire la vidéo : Avez-vous déjà entendu parler d&#x27;une carte mère iGame ?? Cette chose est MALADE !"><img src="https://i.ytimg.com/vi/jNeqh_6-knM/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play">▶</span></button>
+        <div class="vc-body"><b>Avez-vous déjà entendu parler d&#x27;une carte mère iGame ?? Cette chose est MALADE !</b><p>JayzTwoCents — 1 décembre 2026 · <a href="https://www.youtube.com/watch?v=jNeqh_6-knM" target="_blank" rel="noopener">Ouvrir sur YouTube</a></p></div>
       </div>
     </div>
   </section>
 
-  <!-- ============ À SURVEILLER ============ -->
-  <section id="suivre">
-    <h2>🔭 À surveiller</h2>
-    <ul class="news watch">
-      <li><b>DLSS 4.5 Ray Reconstruction</b><p>Déploiement annoncé pour août — surveiller le pilote Game Ready qui l'accompagnera.</p></li>
-      <li><b>Précommandes européennes du LG 27GM950B</b><p>Ouverture le 13 juillet dans la plupart des pays — les prix français devraient tomber à ce moment-là.</p></li>
-      <li><b>Résultats trimestriels (fin juillet)</b><p>AMD vient de passer Intel en datacenter : les chiffres T2 d'AMD, Intel et NVIDIA diront si la tendance se confirme, avec l'ombre du débat « bulle IA ».</p></li>
-      <li><b>Prix DRAM du T3</b><p>Les contrats trimestriels en cours de négociation concrétiseront (ou non) les +40-50 % annoncés.</p></li>
-      <li><b>Restocks du Ryzen 7 5800X3D Anniversary</b><p>Toujours introuvable à 349 $ après l'épuisement du 25 juin.</p></li>
-    </ul>
+  <section id="archives">
+    <h2>📚 Le mois en news <span class="tag">les 4 semaines précédentes</span></h2>
+    <details class="week" open>
+      <summary>Semaine 48 — du 23 au 29 novembre 2026 <span class="tag">21 news</span></summary>
+      <div class="week-body">
+        <h4>🎮 GPU &amp; Cartes graphiques</h4>
+        <ul class="mini">
+          <li><a href="https://www.techpowerup.com/355301/gigabyte-launches-amd-radeon-rx-9060-gaming-oc-8-gb-gpu" target="_blank" rel="noopener">Gigabyte lance le GPU AMD Radeon RX 9060 Gaming OC 8 Go</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Gigabyte Launches AMD Radeon RX 9060 Gaming OC 8 GB GPU">EN→FR</span><span class="src">TechPowerUp · 29 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/355303/exodus-gets-minimum-pc-hardware-requirements-rtx-2060-entry-point-and-rtx-5080-top-end" target="_blank" rel="noopener">Exodus obtient la configuration matérielle minimale requise pour un PC : RTX 2060 Entry-Point et RTX 5080 Top-End</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Exodus Gets Minimum PC Hardware Requirements—RTX 2060 Entry-Point and RTX 5080 Top-End">EN→FR</span><span class="src">TechPowerUp · 29 nov.</span></li>
+          <li><a href="https://hardwareand.co/actualites/breves/inno3d-lance-une-geforce-rtx-5060-ti-16-go-single-slot-mais-peut-on-encore-parler-dune-carte-gaming" target="_blank" rel="noopener">INNO3D lance une GeForce RTX 5060 Ti 16 Go Single Slot, mais peut-on encore parler d&#x27;une carte gaming ?</a><span class="src">Hardware &amp; Co · 25 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/355304/amd-reportedly-stops-taking-rx-7650-gre-orders-from-board-partners" target="_blank" rel="noopener">AMD aurait cessé de prendre des commandes de RX 7650 GRE auprès des partenaires du conseil d&#x27;administration</a> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD Reportedly Stops Taking RX 7650 GRE Orders From Board Partners">EN→FR</span><span class="src">TechPowerUp · 29 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model" target="_blank" rel="noopener">Caveman réutilise une ancienne plate-forme minière pour l&#x27;IA locale et regroupe 72 Go de VRAM sur des GPU incompatibles</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs">EN→FR</span><span class="src">Tom&#x27;s Hardware · 28 nov.</span></li>
+        </ul>
+        <h4>🧠 CPU &amp; Plateformes</h4>
+        <ul class="mini">
+          <li><a href="https://www.techpowerup.com/355300/lenovo-debuts-ideapad-vibe-laptops-14-inch-laptop-with-amd-zen-4-cpus-and-120-hz-display" target="_blank" rel="noopener">Lenovo lance les ordinateurs portables IdeaPad Vibe : ordinateur portable de 14 pouces avec processeurs AMD Zen 4 et écran 120 Hz</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Lenovo Debuts IdeaPad Vibe Laptops: 14-Inch Laptop With AMD Zen 4 CPUs and 120 Hz Display">EN→FR</span><span class="src">TechPowerUp · 29 nov.</span></li>
+          <li><a href="https://www.phoronix.com/review/postgresql-19-benchmarks" target="_blank" rel="noopener">PostgreSQL 19 offre de beaux gains de performances et des références sur AMD EPYC Venice de 6e génération</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : PostgreSQL 19 Delivering Nice Performance Gains, Benchmarks On 6th Gen AMD EPYC Venice">EN→FR</span><span class="src">Phoronix · 25 nov.</span></li>
+        </ul>
+        <h4>💾 Stockage &amp; Mémoire</h4>
+        <ul class="mini">
+          <li><a href="https://www.tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year" target="_blank" rel="noopener">Réalisez une énorme économie de 49 % sur un SSD Samsung 9100 Pro de 2 To pendant que vous le pouvez</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Score a huge 49% saving on a 2TB Samsung 9100 Pro SSD while you can">EN→FR</span><span class="src">Tom&#x27;s Hardware · 28 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/video-games/pc-gaming/this-itch-io-game-has-you-stealing-ram-as-ram-altman-dodge-cars-outrun-unionized-gnomes-and-sneak-ram-grabs-into-a-terms-of-service-agreement" target="_blank" rel="noopener">Ce jeu itch.io vous fait voler de la RAM en tant que RAM Altman</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : This itch.io game has you stealing RAM as RAM Altman">EN→FR</span><span class="src">Tom&#x27;s Hardware · 28 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/355210/sk-hynix-to-start-3d-dram-production-in-2031" target="_blank" rel="noopener">SK hynix va démarrer la production de DRAM 3D en 2031</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : SK hynix to Start 3D DRAM Production in 2031">EN→FR</span><span class="src">TechPowerUp · 25 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/355199/samsung-and-sk-hynix-to-license-ymtcs-xtacking-technology" target="_blank" rel="noopener">Samsung et SK hynix vont obtenir une licence pour la technologie Xtacking de YMTC</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Samsung and SK hynix to License YMTC&#x27;s Xtacking Technology">EN→FR</span><span class="src">TechPowerUp · 25 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/354313/max-out-your-gen-4-slot-predator-gm7-nvme-ssd-up-to-7400-mb-s" target="_blank" rel="noopener">Maximisez votre emplacement Gen 4 : SSD Predator GM7 NVMe (jusqu&#x27;à 7 400 Mo/s)</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Max Out Your Gen 4 Slot: Predator GM7 NVMe SSD (Up to 7400 MB/s)">EN→FR</span><span class="src">TechPowerUp · 25 nov.</span></li>
+        </ul>
+        <h4>🖥️ Périphériques &amp; Écrans</h4>
+        <ul class="mini">
+          <li><a href="https://www.techpowerup.com/355208/iiyama-launches-prolite-xcb4994dqsu-b1-49-inch-curved-dual-qhd-monitor" target="_blank" rel="noopener">iiyama lance le moniteur double QHD incurvé ProLite XCB4994DQSU-B1 de 49 pouces</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : iiyama Launches ProLite XCB4994DQSU-B1 49-inch Curved Dual QHD Monitor">EN→FR</span><span class="src">TechPowerUp · 25 nov.</span></li>
+        </ul>
+        <h4>🛠️ Logiciels, Drivers &amp; Sécurité</h4>
+        <ul class="mini">
+          <li><a href="https://www.techpowerup.com/355302/little-nightmares-iii-developer-planning-2-5d-horror-adventure-game-built-on-dread-vulnerability-and-unease" target="_blank" rel="noopener">Les développeurs de Little Nightmares III planifient un jeu d&#x27;aventure d&#x27;horreur 2.5D &quot;Construit sur l&#x27;effroi, la vulnérabilité et le malaise&quot;</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Little Nightmares III Developer Planning 2.5D Horror Adventure Game &quot;Built on Dread, Vulnerability and Unease&quot;">EN→FR</span><span class="src">TechPowerUp · 29 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster" target="_blank" rel="noopener">Un passionné d&#x27;IA supprime Linux pour un système d&#x27;exploitation d&#x27;assemblage pur de 24 Ko qui démarre en 74 millisecondes</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds">EN→FR</span><span class="src">Tom&#x27;s Hardware · 28 nov.</span></li>
+        </ul>
+        <h4>🏢 Entreprises &amp; Marché</h4>
+        <ul class="mini">
+          <li><a href="https://www.techpowerup.com/355294/tsmc-sees-most-chipmakers-bypassing-a16-on-the-way-to-a14" target="_blank" rel="noopener">TSMC voit la plupart des fabricants de puces contourner l’A16 pour passer à l’A14</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : TSMC Sees Most Chipmakers Bypassing A16 on the Way to A14">EN→FR</span><span class="src">TechPowerUp · 29 nov.</span></li>
+          <li><a href="https://hardwareand.co/actualites/breves/nostalgeek-revivez-44-demos-de-1997-a-2006-signees-3dfx-ati-et-nvidia-directement-dans-votre-navigateur" target="_blank" rel="noopener">Nostalgeek : revivez 44 démos de 1997 à 2006 signées 3dfx, ATI et NVIDIA directement dans votre navigateur</a><span class="src">Hardware &amp; Co · 28 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang" target="_blank" rel="noopener">Des racks Nvidia Blackwell AI interdits font surface en Chine – un centre de données lié à un prêt de 14 millions de dollars et à l&#x27;espion présumée Alice Huang</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang">EN→FR</span><span class="src">Tom&#x27;s Hardware · 28 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution" target="_blank" rel="noopener">Intel contribue à l&#x27;intégration de la super résolution oneVPL AI à FFmpeg</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel Contributes oneVPL AI Super Resolution Integration To FFmpeg">EN→FR</span><span class="src">Phoronix · 28 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/tech-industry/policy/lawsuit-reveals-trumps-alleged-strong-arming-of-intel-troubled-chipmaker-allegedly-forced-to-give-white-house-10-percent-stake-for-release-of-chips-act-funds" target="_blank" rel="noopener">Le procès accuse Trump de disposer d&#x27;informations musclées</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Lawsuit alleges Trump strong-armed Intel">EN→FR</span><span class="src">Tom&#x27;s Hardware · 25 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/355279/intel-moon-lake-and-wildcat-lake-refresh-compute-tile-sizes-leaked" target="_blank" rel="noopener">Fuite des tailles de tuiles de calcul Intel &quot;Moon Lake&quot; et &quot;Wildcat Lake Refresh&quot;</a> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel &quot;Moon Lake&quot; and &quot;Wildcat Lake Refresh&quot; Compute Tile Sizes Leaked">EN→FR</span><span class="src">TechPowerUp · 28 nov.</span></li>
+        </ul>
+      </div>
+    </details>
+    <details class="week">
+      <summary>Semaine 47 — du 16 au 22 novembre 2026 <span class="tag">37 news</span></summary>
+      <div class="week-body">
+        <h4>🎮 GPU &amp; Cartes graphiques</h4>
+        <ul class="mini">
+          <li><a href="https://www.cowcotland.com/news/103268/nvidia-rubin-hpc-plus-de-50-000-cuda-cores-dans-un-seul-gpu-c-est-completement-fou.html" target="_blank" rel="noopener">NVIDIA Rubin HPC : plus de 50 000 CUDA cores dans un seul GPU, c&#x27;est complètement fou !</a><span class="src">Cowcotland · 18 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/pc-components/gpus/moore-threads-next-lushan-gaming-gpu-could-pack-a-record-64gb-of-vram-doubles-the-rtx-5090s-32gb-lofty-claims-of-15x-gaming-and-50x-ray-tracing-over-mtt-s80" target="_blank" rel="noopener">Le prochain GPU de jeu « Lushan » de Moore Threads pourrait contenir un record de 64 Go de VRAM</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Moore Threads&#x27; next &#x27;Lushan&#x27; gaming GPU could pack a record 64GB of VRAM">EN→FR</span><span class="src">Tom&#x27;s Hardware · 22 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/355028/techpowerup-gpu-z-v2-72-0-released" target="_blank" rel="noopener">Sortie de TechPowerUp GPU-Z v2.72.0</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : TechPowerUp GPU-Z v2.72.0 Released">EN→FR</span><span class="src">TechPowerUp · 19 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Intel-GPU-270-Open-Performance" target="_blank" rel="noopener">Intel parle des performances du GPU D270 et de la prise en charge des logiciels Open Source</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel Talks Up GPU D270 Performance &amp; Open-Source Software Support">EN→FR</span><span class="src">Phoronix · 16 nov.</span></li>
+        </ul>
+        <h4>🧠 CPU &amp; Plateformes</h4>
+        <ul class="mini">
+          <li><a href="https://www.cowcotland.com/news/103290/gpd-win-mini-ultra-les-aventuriers-de-l-arc-g3-extreme.html" target="_blank" rel="noopener">GPD WIN Mini Ultra, les Aventuriers de l&#x27;Arc G3 Extreme</a><span class="src">Cowcotland · 19 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103284/asus-zenbook-14-un-ultraportable-oled-et-snapdragon-x-a-799-euros-ca-donne-quoi.html" target="_blank" rel="noopener">ASUS Zenbook 14 : un ultraportable OLED et Snapdragon X à 799 euros, ça donne quoi ?</a><span class="src">Cowcotland · 18 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Unsloth-Desktop-Ryzen-AI-NPU" target="_blank" rel="noopener">Unsloth Desktop prend désormais en charge l&#x27;utilisation du NPU AMD Ryzen AI, y compris sous Linux</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Unsloth Desktop Now Supports Using The AMD Ryzen AI NPU - Including On Linux">EN→FR</span><span class="src">Phoronix · 19 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/tech-industry/semiconductors/ai-agents-design-an-entirely-new-cpu-architecture-from-scratch-startup-claims-frostbite-posts-4-59x-the-performance-per-watt-of-an-in-order-core-in-pre-silicon-tests" target="_blank" rel="noopener">Les agents IA conçoivent une toute nouvelle architecture de processeur à partir de zéro, affirme la startup</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AI agents design an entirely new CPU architecture from scratch, startup claims">EN→FR</span><span class="src">Tom&#x27;s Hardware · 22 nov.</span></li>
+          <li><a href="https://www.phoronix.com/review/mrdimm-8800-12800-amd-epyc" target="_blank" rel="noopener">Performances de mémoire MRDIMM 8 800 MT/s contre 12 800 MT/s avec AMD EPYC Venice</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : MRDIMM 8800 MT/s vs. 12800 MT/s Memory Performance With AMD EPYC Venice">EN→FR</span><span class="src">Phoronix · 16 nov.</span></li>
+        </ul>
+        <h4>💾 Stockage &amp; Mémoire</h4>
+        <ul class="mini">
+          <li><a href="https://www.cowcotland.com/news/103296/le-jedec-devoile-les-premieres-specifications-de-la-ddr6-avec-du-12-800-mt-s-et-des-barrettes-beaucoup-plus-compactes.html" target="_blank" rel="noopener">Le JEDEC dévoile les premières spécifications de la DDR6, avec du 12 800 MT/s et des barrettes beaucoup plus compactes !</a><span class="src">Cowcotland · 19 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103292/enfin-une-bonne-nouvelle-pour-les-ssd-le-prix-de-la-memoire-nand-chute-de-20.html" target="_blank" rel="noopener">Enfin une bonne nouvelle pour les SSD ? Le prix de la mémoire NAND chute de 20 % !</a><span class="src">Cowcotland · 19 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103297/c-est-au-tour-des-drivers-nvidia-de-faire-travailler-vos-ssd.html" target="_blank" rel="noopener">C&#x27;est au tour des drivers NVIDIA de faire travailler vos SSD !</a><span class="src">Cowcotland · 19 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103295/enfin-du-2-x-16-go-de-ddr4-sous-les-200-euros-le-premier-vrai-signe-d-une-baisse-de-la-ram-ou-pas.html" target="_blank" rel="noopener">Enfin du 2 x 16 Go de DDR4 sous les 200 euros : le premier vrai signe d&#x27;une baisse de la RAM ? ou pas...</a><span class="src">Cowcotland · 19 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103285/l-action-collective-samsung-sk-hynix-et-micron-peut-se-poursuivre.html" target="_blank" rel="noopener">L&#x27;action collective Samsung, SK Hynix et Micron peut se poursuivre !</a><span class="src">Cowcotland · 18 nov.</span></li>
+          <li><a href="https://hardwareand.co/actualites/breves/le-jedec-precise-les-specifications-de-la-ddr6-avec-une-surprise-sympa" target="_blank" rel="noopener">Le JEDEC précise les spécifications de la DDR6, avec une surprise sympa !</a><span class="src">Hardware &amp; Co · 19 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/desktops/mini-pcs/minisforum-elite-mini-m2-air-304-review" target="_blank" rel="noopener">Test du Minisforum Elite Mini M2 Air-304 : Un Wildcat silencieux et compact</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Minisforum Elite Mini M2 Air-304 review: A quiet and compact Wildcat">EN→FR</span><span class="src">Tom&#x27;s Hardware · 16 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/354897/kingston-technology-highlights-enterprise-solutions-for-hpc-ai-applications-at-supercomputing-2026" target="_blank" rel="noopener">Kingston Technology présente ses solutions d&#x27;entreprise pour les applications HPC et IA au Supercomputing 2026</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Kingston Technology Highlights Enterprise Solutions for HPC, AI Applications at Supercomputing 2026">EN→FR</span><span class="src">TechPowerUp · 16 nov.</span></li>
+        </ul>
+        <h4>🖥️ Périphériques &amp; Écrans</h4>
+        <ul class="mini">
+          <li><a href="https://www.cowcotland.com/news/103283/pulsar-propose-ses-souris-x2-crazylight-2-qui-sont-follement-legeres.html" target="_blank" rel="noopener">Pulsar propose ses souris X2 CrazyLight 2 : qui sont follement légères !</a><span class="src">Cowcotland · 18 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103282/les-livraisons-d-ecrans-oled-doublent-sur-un-an-au-troisieme-trimestre-2026.html" target="_blank" rel="noopener">Les livraisons d&#x27;écrans OLED doublent sur un an au troisième trimestre 2026</a><span class="src">Cowcotland · 18 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103277/alienware-aw3226q-le-32-pouces-4k-rgb-stripe-tandem-oled-arrive-a-749-euros.html" target="_blank" rel="noopener">Alienware AW3226Q : le 32 pouces 4K RGB Stripe Tandem OLED arrive à 749 euros</a><span class="src">Cowcotland · 18 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/monitors/gaming-monitors/msis-magnificent-32-inch-4k-qd-oled-gaming-monitor-tumbles-to-just-usd569-save-usd130-at-b-and-h-photo-with-this-black-friday-mag-321up-deal-the-perfect-gaming-upgrade-for-your-pc" target="_blank" rel="noopener">Le magnifique moniteur de jeu 4K QD-OLED de 32 pouces de MSI tombe à seulement 569 $</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : MSI&#x27;s magnificent 32-inch 4K QD-OLED gaming monitor tumbles to just $569">EN→FR</span><span class="src">Tom&#x27;s Hardware · 22 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/354896/tcl-csot-showcases-latest-ijp-oled-developments-and-display-innovations-at-dtc2026" target="_blank" rel="noopener">TCL CSOT présente les derniers développements IJP OLED et les innovations en matière d&#x27;affichage au DTC2026</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : TCL CSOT Showcases Latest IJP OLED Developments and Display Innovations at DTC2026">EN→FR</span><span class="src">TechPowerUp · 16 nov.</span></li>
+        </ul>
+        <h4>🛠️ Logiciels, Drivers &amp; Sécurité</h4>
+        <ul class="mini">
+          <li><a href="https://www.cowcotland.com/news/103293/amd-publie-les-drivers-adrenalin-26-11-2-whql.html" target="_blank" rel="noopener">AMD publie les drivers Adrenalin 26.11.2 WHQL</a><span class="src">Cowcotland · 19 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103276/windows-11-pro-a-23-et-office-2024-pro-a-18-durant-le-mois-on-tu-ne-vois-rien.html" target="_blank" rel="noopener">Windows 11 Pro à 23 U+20AC et Office 2024 Pro à 18 U+20AC durant le mois on tu ne vois rien !!!</a><span class="src">Cowcotland · 18 nov.</span></li>
+          <li><a href="https://www.phoronix.com/review/windows-ubuntu2610-strix-halo" target="_blank" rel="noopener">Performances Linux de Windows 11 par rapport à Ubuntu 26.10 sur AMD Ryzen AI Max+</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Windows 11 vs. Ubuntu 26.10 Linux Performance On AMD Ryzen AI Max+">EN→FR</span><span class="src">Phoronix · 19 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/CachyOS-November-2026" target="_blank" rel="noopener">CachyOS novembre 2026 publié avec prise en charge EAC Linux v2 et nouvel outil de récupération</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : CachyOS November 2026 Released With EAC Linux v2 Support, New Recovery Tool">EN→FR</span><span class="src">Phoronix · 22 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Coral-Rapids-Razor-Lake-7.4" target="_blank" rel="noopener">ID de modèle Intel Coral Rapids et Razor Lake soumis pour Linux 7.4-rc4</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel Coral Rapids &amp; Razor Lake Model IDs Submitted For Linux 7.4-rc4">EN→FR</span><span class="src">Phoronix · 22 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Linux-7.5-Ambarella-SoCs" target="_blank" rel="noopener">Linux 7.5 va introduire la prise en charge initiale principale des SoC Ambarella</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Linux 7.5 To Introduce Initial Mainline Support For Ambarella SoCs">EN→FR</span><span class="src">Phoronix · 22 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Rust-WMI-Driver-Clevo-Laptops" target="_blank" rel="noopener">Le premier pilote Linux Rust WMI en cours de développement est destiné aux ordinateurs portables Clevo</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : The First Rust WMI Linux Driver Being Developed Is For Clevo Laptops">EN→FR</span><span class="src">Phoronix · 22 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Debian-APT-Removing-Features" target="_blank" rel="noopener">L&#x27;APT de Debian supprime certaines fonctionnalités en raison des progrès réalisés dans les découvertes en matière de sécurité de l&#x27;IA</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Debian&#x27;s APT Removing Some Features Due To Advancements In AI Security Discoveries">EN→FR</span><span class="src">Phoronix · 19 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/355010/amd-software-adrenalin-26-11-2-whql-drivers-released" target="_blank" rel="noopener">Pilotes AMD Software Adrenalin 26.11.2 WHQL publiés</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD Software Adrenalin 26.11.2 WHQL Drivers Released">EN→FR</span><span class="src">TechPowerUp · 19 nov.</span></li>
+        </ul>
+        <h4>🏢 Entreprises &amp; Marché</h4>
+        <ul class="mini">
+          <li><a href="https://www.cowcotland.com/news/103270/amd-tease-deja-son-ces-2027.html" target="_blank" rel="noopener">AMD tease déjà son CES 2027 !</a><span class="src">Cowcotland · 18 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103275/jensen-huang-ne-reviendra-pas-mais-les-milliards-continuent-de-pleuvoir-chez-nvidia.html" target="_blank" rel="noopener">Jensen Huang ne reviendra pas, mais les milliards continuent de pleuvoir chez NVIDIA !</a><span class="src">Cowcotland · 18 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Intel-PSR2-Panel-Replay-Joiner" target="_blank" rel="noopener">PSR2 et Panel Replay + Pipe Joiner seront pris en charge pour Intel sur Linux 7.5</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : PSR2 &amp; Panel Replay + Pipe Joiner To Be Supported For Intel On Linux 7.5">EN→FR</span><span class="src">Phoronix · 22 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/pc-components/cpus/overlocker-uses-vibecoded-bios-modification-to-target-intels-non-k-overclocking-restrictions-attempts-to-revive-asrocks-discontinued-skyoc-technology" target="_blank" rel="noopener">Overlocker utilise la modification du BIOS vibecoded pour cibler les restrictions d&#x27;overclocking non-K d&#x27;Intel</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Overlocker uses vibecoded BIOS modification to target Intel&#x27;s non-K overclocking restrictions">EN→FR</span><span class="src">Tom&#x27;s Hardware · 16 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/pc-components/cpus/intel-continues-layoffs-with-cuts-to-its-it-department-hundreds-of-employees-reportedly-affected-companys-workforce-reduced-by-27-800-under-lip-bu-tan" target="_blank" rel="noopener">Intel poursuit les licenciements avec des suppressions dans son service informatique, des centaines d&#x27;employés seraient touchés</a> <span class="badge rumeur">Rumeur</span> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel continues layoffs with cuts to its IT department, hundreds of employees reportedly affected">EN→FR</span><span class="src">Tom&#x27;s Hardware · 19 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat" target="_blank" rel="noopener">Anthropic affirme que Claude Mythos Preview a réduit l&#x27;intégration de l&#x27;AMD MI355X de 12 mois à environ trois jours</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Anthropic says Claude Mythos Preview cut AMD MI355X onboarding from up to 12 months to around three days">EN→FR</span><span class="src">Tom&#x27;s Hardware · 16 nov.</span></li>
+        </ul>
+      </div>
+    </details>
+    <details class="week">
+      <summary>Semaine 46 — du 9 au 15 novembre 2026 <span class="tag">10 news</span></summary>
+      <div class="week-body">
+        <h4>🎮 GPU &amp; Cartes graphiques</h4>
+        <ul class="mini">
+          <li><a href="https://www.techpowerup.com/354643/asrock-updates-vbios-flashing-utility-following-radeon-rx-7900-xt-xtx-bricking-reports" target="_blank" rel="noopener">ASRock met à jour l&#x27;utilitaire de flashage VBIOS suite aux rapports de briquetage Radeon RX 7900 XT/XTX</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : ASRock Updates VBIOS Flashing Utility Following Radeon RX 7900 XT/XTX Bricking Reports">EN→FR</span><span class="src">TechPowerUp · 10 nov.</span></li>
+        </ul>
+        <h4>🧠 CPU &amp; Plateformes</h4>
+        <ul class="mini">
+          <li><a href="https://www.phoronix.com/news/AMD-AOCL-6.0" target="_blank" rel="noopener">AMD AOCL 6.0 présente une nouvelle bibliothèque RNG et les optimisations initiales du processeur Zen 6</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : AMD AOCL 6.0 Introduces New RNG Library, Initial Zen 6 CPU Optimizations">EN→FR</span><span class="src">Phoronix · 13 nov.</span></li>
+        </ul>
+        <h4>🖥️ Périphériques &amp; Écrans</h4>
+        <ul class="mini">
+          <li><a href="https://www.cowcotland.com/news/103214/philips-evnia-27m2d5901a-un-ecran-dual-mode-capable-de-monter-a-5k-180-hz.html" target="_blank" rel="noopener">Philips Evnia 27M2D5901A : un écran Dual Mode capable de monter à 5K 180 Hz</a><span class="src">Cowcotland · 13 nov.</span></li>
+          <li><a href="https://www.cowcotland.com/news/103213/aoc-u32u4-un-ecran-qd-oled-4k-de-31-5-pouces-a-120-hz.html" target="_blank" rel="noopener">AOC U32U4 : un écran QD-OLED 4K de 31,5 pouces à 120 Hz</a><span class="src">Cowcotland · 13 nov.</span></li>
+        </ul>
+        <h4>🛠️ Logiciels, Drivers &amp; Sécurité</h4>
+        <ul class="mini">
+          <li><a href="https://www.phoronix.com/news/Linux-7.5-GlandaGPU-Driver" target="_blank" rel="noopener">Linux 7.5 vers pilote en amont pour le nouveau GPU Glanda</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Linux 7.5 To Upstream Driver For New Glanda GPU">EN→FR</span><span class="src">Phoronix · 13 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Eight-More-XOrg-Server-Issues" target="_blank" rel="noopener">Huit autres problèmes de sécurité rendus publics pour le serveur X.Org / XWayland</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Eight More Security Issues Made Public For The X.Org Server / XWayland">EN→FR</span><span class="src">Phoronix · 10 nov.</span></li>
+          <li><a href="https://www.theverge.com/tech/1030282/amazon-ring-robotics-rover-cam-4k-security-business" target="_blank" rel="noopener">Amazon a transformé son robot Alexa en robot de patrouille de sécurité Ring</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Amazon turned its Alexa robot into a Ring security patrol bot">EN→FR</span><span class="src">The Verge · 10 nov.</span></li>
+        </ul>
+        <h4>🏢 Entreprises &amp; Marché</h4>
+        <ul class="mini">
+          <li><a href="https://www.cowcotland.com/news/103165/nvidia-et-jensen-huang-attaques-en-justice-par-des-actionnaires-190-milliards-de-dollars-envoles.html" target="_blank" rel="noopener">NVIDIA et Jensen Huang attaqués en justice par des actionnaires, 190 milliards de dollars envolés !!!</a><span class="src">Cowcotland · 10 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/tech-industry/broken-and-shattered-nvidia-ceo-jensen-huang-surrendered-during-resignation-meeting-report-claims-thousands-of-employees-rally-calling-for-reinstatement-on-internal-forum" target="_blank" rel="noopener">Le PDG de Nvidia, « brisé et brisé », Jensen Huang, s&#x27;est rendu lors d&#x27;une réunion de démission, selon un rapport</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : ‘Broken and shattered’ Nvidia CEO Jensen Huang surrendered during resignation meeting, report claims">EN→FR</span><span class="src">Tom&#x27;s Hardware · 13 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Intel-GCC-Coral-Rapids-Razor" target="_blank" rel="noopener">Intel publie le code initial du compilateur GCC pour Razor Lake et Coral Rapids</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Intel Posts Initial GCC Compiler Code For Razor Lake &amp; Coral Rapids">EN→FR</span><span class="src">Phoronix · 13 nov.</span></li>
+        </ul>
+      </div>
+    </details>
+    <details class="week">
+      <summary>Semaine 45 — du 2 au 8 novembre 2026 <span class="tag">16 news</span></summary>
+      <div class="week-body">
+        <h4>🎮 GPU &amp; Cartes graphiques</h4>
+        <ul class="mini">
+          <li><a href="https://www.cowcotland.com/news/103128/la-rtx-5090-a-8500-euros-mdr-et-pour-les-autres-c-est-surtout-la-hausse-malgre-quelques-belles-baisses.html" target="_blank" rel="noopener">la RTX 5090 à 8500 euros, MDR !!! Et pour les autres, c&#x27;est surtout la hausse, malgré quelques belles baisses !</a><span class="src">Cowcotland · 7 nov.</span></li>
+        </ul>
+        <h4>💾 Stockage &amp; Mémoire</h4>
+        <ul class="mini">
+          <li><a href="https://hardwareand.co/actualites/breves/pour-la-premiere-fois-en-20-ans-cpu-z-validator-observe-une-baisse-de-la-quantite-de-ram-dans-les-pc" target="_blank" rel="noopener">Pour la première fois en 20 ans, CPU-Z Validator observe une baisse de la quantité de RAM dans les PC</a><span class="src">Hardware &amp; Co · 7 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/KDE-Plasma-6.9-Leak-Desktop" target="_blank" rel="noopener">KDE Plasma 6.9 cessera de perdre de la mémoire lors d&#x27;un clic droit sur des fichiers/dossiers sur le bureau</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : KDE Plasma 6.9 Will Stop Leaking Memory When Right Clicking Files/Folders On Desktop">EN→FR</span><span class="src">Phoronix · 7 nov.</span></li>
+          <li><a href="https://www.theverge.com/ai-artificial-intelligence/1026292/sam-altman-ram-shortage-pcs-comments" target="_blank" rel="noopener">Sam Altman répond aux commentaires sur la RAM : les gens devraient « mettre autant qu&#x27;ils veulent dans leur ordinateur »</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Sam Altman addresses RAM comments: people should ‘put as much as they want in their computers’">EN→FR</span><span class="src">The Verge · 4 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/pc-components/dram/micron-details-ambitious-dram-and-nand-roadmap-3d-nand-high-na-euv-new-materials-and-custom-silicon-makes-a-comeback" target="_blank" rel="noopener">Micron détaille une feuille de route ambitieuse pour la DRAM et la NAND : la NAND 3D, l&#x27;EUV High-NA, les nouveaux matériaux et le silicium personnalisé font leur retour</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Micron details ambitious DRAM and NAND roadmap — 3D NAND, High-NA EUV, new materials, and custom silicon makes a comeback">EN→FR</span><span class="src">Tom&#x27;s Hardware · 4 nov.</span></li>
+        </ul>
+        <h4>🖥️ Périphériques &amp; Écrans</h4>
+        <ul class="mini">
+          <li><a href="https://www.techpowerup.com/354558/tcl-csot-inkjet-oled-t8-factory-begins-equipment-installation-phase" target="_blank" rel="noopener">L&#x27;usine TCL CSOT Inkjet OLED t8 commence la phase d&#x27;installation de l&#x27;équipement</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : TCL CSOT Inkjet OLED t8 Factory Begins Equipment Installation Phase">EN→FR</span><span class="src">TechPowerUp · 7 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/354462/jbl-professional-introduces-3-series-mkiii-powered-studio-monitors-and-subwoofer" target="_blank" rel="noopener">JBL Professional présente les moniteurs de studio et le caisson de basses alimentés par la série 3 MkIII</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : JBL Professional Introduces 3 Series MkIII Powered Studio Monitors and Subwoofer">EN→FR</span><span class="src">TechPowerUp · 4 nov.</span></li>
+          <li><a href="https://www.techpowerup.com/354256/teclast-v16q-portable-monitor-with-a-16-inch-2-5k-high-refresh-rate-screen" target="_blank" rel="noopener">Moniteur portable Teclast V16Q avec un écran de 16 pouces à taux de rafraîchissement élevé de 2,5K</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Teclast V16Q Portable Monitor with a 16-Inch 2.5K High-Refresh-Rate Screen">EN→FR</span><span class="src">TechPowerUp · 4 nov.</span></li>
+        </ul>
+        <h4>🛠️ Logiciels, Drivers &amp; Sécurité</h4>
+        <ul class="mini">
+          <li><a href="https://www.phoronix.com/news/Kmorph-Linux-Crash-Recovery" target="_blank" rel="noopener">Kmorph vise à fournir une récupération en cas de crash du noyau Linux sans redémarrage</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Kmorph Aims To Provide Rebootless Linux Kernel Crash Recovery">EN→FR</span><span class="src">Phoronix · 7 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Azure-Linux-3.0.2022" target="_blank" rel="noopener">Azure Linux 3.0.2022 de Microsoft est livré avec plus de 470 correctifs de sécurité</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Microsoft&#x27;s Azure Linux 3.0.2022 Ships With More Than 470 Security Fixes">EN→FR</span><span class="src">Phoronix · 7 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Asahi-Linux-7.3-Report" target="_blank" rel="noopener">Asahi Linux fait des progrès dans le domaine des jeux et davantage de streaming Apple Silicon</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Asahi Linux Makes Progress On Gaming, More Apple Silicon Upstreaming">EN→FR</span><span class="src">Phoronix · 7 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/NVIDIA-620.70.06-Linux-Driver" target="_blank" rel="noopener">Pilote Linux NVIDIA 620.70.06 publié avec les correctifs Wayland et le travail sur les performances</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : NVIDIA 620.70.06 Linux Driver Released With Wayland Fixes &amp; Performance Work">EN→FR</span><span class="src">Phoronix · 4 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Linux-7.3-Likely-LTS" target="_blank" rel="noopener">Linux 7.3 sera très probablement le noyau LTS de cette année</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Linux 7.3 Will More Than Likely Be This Year&#x27;s LTS Kernel">EN→FR</span><span class="src">Phoronix · 4 nov.</span></li>
+        </ul>
+        <h4>🏢 Entreprises &amp; Marché</h4>
+        <ul class="mini">
+          <li><a href="https://www.tomshardware.com/tech-industry/big-tech/nvidias-jensen-huang-officially-called-to-congress-due-to-reports-of-a-chinese-spy-plot-officials-mention-growing-concerns-over-national-security" target="_blank" rel="noopener">Jensen Huang de Nvidia officiellement convoqué au Congrès en raison d&#x27;informations faisant état d&#x27;un complot d&#x27;espionnage chinois</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Nvidia&#x27;s Jensen Huang officially called to Congress due to reports of a Chinese spy plot">EN→FR</span><span class="src">Tom&#x27;s Hardware · 7 nov.</span></li>
+          <li><a href="https://www.tomshardware.com/pc-components/dram/tsmc-denies-exploring-3d-dram-at-nvidias-request-advanced-memory-tech-is-still-years-from-market-viability" target="_blank" rel="noopener">TSMC nie avoir exploré la DRAM 3D à la demande de Nvidia</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : TSMC denies exploring 3D DRAM at Nvidia&#x27;s request">EN→FR</span><span class="src">Tom&#x27;s Hardware · 7 nov.</span></li>
+          <li><a href="https://www.phoronix.com/news/Vulkan-1.4.368" target="_blank" rel="noopener">Vulkan 1.4.368 publié avec de nouvelles extensions de Valve et NVIDIA</a> <span class="lang" title="Traduit automatiquement de l'anglais — titre original : Vulkan 1.4.368 Released With New Extensions From Valve &amp; NVIDIA">EN→FR</span><span class="src">Phoronix · 7 nov.</span></li>
+        </ul>
+      </div>
+    </details>
   </section>
 
-  <!-- ============ APPLICATION MOBILE ============ -->
   <section id="app">
     <h2>📱 L'application mobile <span class="tag">iOS · Android · gratuite</span></h2>
     <div class="app-grid">
@@ -414,23 +758,22 @@
           <h3>Sur Android</h3>
           <p>1. Scannez le QR code avec l'appareil photo.<br>
              2. Ouvrez le lien dans <b>Chrome</b>.<br>
-             3. Touchez <b>« Installer l'application »</b> (ou menu ⋮ → « Ajouter à l'écran d'accueil »).<br>
-             L'application s'installe comme une app native, avec son icône et son mode hors-ligne.</p>
+             3. Touchez <b>« Installer l'application »</b> (ou menu ⋮ → « Ajouter à l'écran d'accueil »).</p>
         </article>
-        <article class="card" id="iosCard">
+        <article class="card">
           <span class="os">🍎</span>
           <h3>Sur iPhone / iPad</h3>
           <p>1. Scannez le QR code avec l'appareil photo.<br>
              2. Ouvrez le lien dans <b>Safari</b>.<br>
-             3. Touchez <b>Partager</b> <span style="opacity:.8">(carré avec flèche ↑)</span> puis <b>« Sur l'écran d'accueil »</b>.<br>
+             3. Touchez <b>Partager</b> (carré avec flèche ↑) puis <b>« Sur l'écran d'accueil »</b>.<br>
              <span id="iosHint" hidden>👉 Vous êtes sur iPhone : faites-le maintenant depuis cette page !</span></p>
         </article>
         <article class="card">
           <span class="os">✨</span>
           <h3>Ce que fait l'application</h3>
           <p>• Consultation <b>hors-ligne</b> du dernier récap.<br>
-             • <b>Alertes</b> quand de nouvelles news sont publiées (bouton 🔔 en haut).<br>
-             • Contenu <b>mis à jour automatiquement tous les 3 jours</b>.<br>
+             • <b>Alertes</b> quand de nouvelles news sont publiées (bouton 🔔).<br>
+             • Contenu, images et vidéos <b>renouvelés automatiquement</b>.<br>
              • Aucune inscription, aucune pub, aucun traçage.</p>
         </article>
       </div>
@@ -441,12 +784,9 @@
 
 <footer>
   <div class="wrap">
-    <b>Sources consultées cette semaine</b>
-    <ul>
-      <li>• <a href="https://videocardz.com" target="_blank" rel="noopener">VideoCardz</a> · <a href="https://www.cowcotland.com" target="_blank" rel="noopener">Cowcotland</a> · <a href="https://www.tomshardware.com" target="_blank" rel="noopener">Tom's Hardware</a> · <a href="https://www.techpowerup.com" target="_blank" rel="noopener">TechPowerUp</a> · <a href="https://www.thefpsreview.com" target="_blank" rel="noopener">The FPS Review</a></li>
-      <li>• <a href="https://www.amd.com" target="_blank" rel="noopener">AMD</a> · <a href="https://www.nvidia.com" target="_blank" rel="noopener">NVIDIA</a> · <a href="https://news.samsung.com" target="_blank" rel="noopener">Samsung Newsroom</a> · <a href="https://www.flatpanelshd.com" target="_blank" rel="noopener">FlatpanelsHD</a> · <a href="https://www.pcgamer.com" target="_blank" rel="noopener">PC Gamer</a> · <a href="https://www.cnbc.com" target="_blank" rel="noopener">CNBC</a> · <a href="https://frame.work" target="_blank" rel="noopener">Framework</a></li>
-    </ul>
-    <p style="margin-top:14px"><em>Toutes les sources sont vérifiées. Les rumeurs sont explicitement signalées. Images : NVIDIA, ASUS, Tom's Hardware, HardwareCooking (crédits sous chaque visuel). <a href="archives/2026-S26.html">Archives : semaine 26</a>.</em></p>
+    <b>Sources consultées lors de cette mise à jour</b>
+    <p style="margin-top:8px">Cowcotland · Tom&#x27;s Hardware FR · Les Numériques · Clubic · 01net · Frandroid · Tom&#x27;s Hardware · TechPowerUp · Phoronix · The Verge — Vidéos : Hardware Unboxed · Gamers Nexus · Linus Tech Tips · JayzTwoCents · Digital Foundry</p>
+    <p style="margin-top:14px"><em>Page générée automatiquement à partir des flux RSS des sources. Les news anglaises sont traduites automatiquement en français (repère « EN→FR » : survolez-le pour voir le titre original). Les images et vidéos appartiennent à leurs auteurs et renvoient vers l'article ou la vidéo d'origine. Les rumeurs sont explicitement signalées. Historique conservé : 1 mois.</em></p>
   </div>
 </footer>
 

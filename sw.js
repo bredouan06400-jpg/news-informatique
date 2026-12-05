@@ -1,7 +1,7 @@
 /* Service worker — News Informatique
-   IMPORTANT : incrémenter VERSION à chaque mise à jour du contenu
-   (l'agent quotidien s'en charge). */
-const VERSION = '2026-S49-auto20261204T1541';
+   VERSION est réécrite automatiquement par scripts/update_news.py
+   à chaque mise à jour du contenu (rafraîchit le cache hors-ligne). */
+const VERSION = '2026-S49-20261205T1342';
 const CACHE = 'news-info-' + VERSION;
 
 const PRECACHE = [
