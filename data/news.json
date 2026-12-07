@@ -1,6 +1,6 @@
 {
  "edition": "2026-S50",
- "updated": "2026-12-07T16:43:09+00:00",
+ "updated": "2026-12-07T20:32:27+00:00",
  "sources": [
   "Cowcotland",
   "Hardware & Co",
@@ -14,6 +14,114 @@
   "The Verge"
  ],
  "items": [
+  {
+   "id": "32bbdc9414b3cc4d",
+   "title": "IA locale sans Nvidia : Intel muscle sa carte Arc Pro B65 avec 32 Go de VRAM, mais la B70 lui fait de l’ombre",
+   "link": "https://www.frandroid.com/marques/intel/3356269_ia-locale-sans-nvidia-intel-muscle-sa-carte-arc-pro-b65-avec-32-go-de-vram-mais-la-b70-lui-fait-de-lombre",
+   "source": "Frandroid",
+   "lang": "fr",
+   "date": "2026-12-07T20:00:57+00:00",
+   "summary": "Intel muscle sa carte professionnelle Arc Pro B65 avec une déclinaison Super pensée pour faire tourner des modèles d'IA directement sur son PC. Grâce à ses 32 Go de mémoire vidéo et des fréquences revues à la hausse, elle talonne…",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-103.png?resize=1200,675&key=ae968d87",
+   "cat": "marche",
+   "rumor": false
+  },
+  {
+   "id": "6dbbbab58415884f",
+   "title": "Raptor Lake n'est toujours pas mort chez Intel : les 7 nouveaux modèles en fuite un mois avant leur lancement ?",
+   "link": "https://hardwareand.co/actualites/breves/raptor-lake-nest-toujours-pas-mort-chez-intel-les-7-nouveaux-modeles-en-fuite-un-mois-avant-leur-lancement",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-07T19:23:59+00:00",
+   "summary": "Une première rumeur en juin 2026, puis une confirmation par GIGABYTE en octobre et désormais les noms et caractéristiques complets des modèles supposés, les choses seront finalement allées assez vite concernant Raptor Lake Next,…",
+   "image": "https://hardwareand.co/images/thumb/maurice-bouchon_thumb.webp",
+   "cat": "marche",
+   "rumor": true
+  },
+  {
+   "id": "fff852ce2ca71004",
+   "title": "Test de l’Asus ExpertBook A7 : ce PC Windows OLED 120 Hz coûte presque le prix d’un MacBook Air M5",
+   "link": "https://www.frandroid.com/test/3356165_test-asus-expertbook-a7",
+   "source": "Frandroid",
+   "lang": "fr",
+   "date": "2026-12-07T19:16:40+00:00",
+   "summary": "Asus a soigné tout ce qui se voit sur son ExpertBook A7, avec un écran OLED mat superbe, un châssis en aluminium de 1,2 kg et plus de 15 heures d'autonomie en navigation. Sous le capot, sa puce Intel Core 5 320 tourne pourtant au…",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/frandroid-asus-expertbook-a7-asus-une-frandroid-16-10-frandroid.jpg?resize=1200,675&key=16f25343",
+   "cat": "ecrans",
+   "rumor": false
+  },
+  {
+   "id": "746bd4f82adaa10d",
+   "title": "BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput",
+   "link": "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets",
+   "source": "Phoronix",
+   "lang": "en",
+   "date": "2026-12-07T18:52:00+00:00",
+   "summary": "Building upon Linux's BIG TCP support that allows for larger TSO.GRO packet sizes and can yield some significant performance improvements, BIG TCP packets are next coming to IP tunnel functionality in Linux...",
+   "image": null,
+   "cat": "logiciel",
+   "rumor": false
+  },
+  {
+   "id": "642149defda61d2c",
+   "title": "CXMT Starts HBM3E Mass Production with 40% Yields",
+   "link": "https://www.techpowerup.com/355556/cxmt-starts-hbm3e-mass-production-with-40-yields",
+   "source": "TechPowerUp",
+   "lang": "en",
+   "date": "2026-12-07T18:36:37+00:00",
+   "summary": "CXMT's HBM3E memory reportedly began mass production in November, but current yields are only at 40%. According to research and supply chain checks by Morgan Stanley investment bank, CXMT is indeed mass-producing HBM3E memory,…",
+   "image": "https://www.techpowerup.com/img/E5vhwG7g0b8maZwZ.jpg",
+   "cat": "memoire",
+   "rumor": false
+  },
+  {
+   "id": "3f1b15fb070afa67",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "The Verge",
+   "lang": "en",
+   "date": "2026-12-07T18:26:12+00:00",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "cat": "marche",
+   "rumor": false
+  },
+  {
+   "id": "77c01c692d81ebf2",
+   "title": "Core 7 2700 et Core 5 2650K mènent la gamme Raptor Lake NEXT desktop d'Intel : pas de Core 9 au programme",
+   "link": "https://www.clubic.com/actualite-643126-core-7-2700-et-core-5-2650k-menent-la-gamme-raptor-lake-next-desktop-d-intel-pas-de-core-9-au-programme.html",
+   "source": "Clubic",
+   "lang": "fr",
+   "date": "2026-12-07T17:49:00+00:00",
+   "summary": "Un produit opportuniste ? Voilà qui semble parfaitement décrire la nouvelle gamme Raptor Lake NEXT bientôt lancée par Intel.",
+   "image": "https://pic.clubic.com/v1/images/2485063/raw",
+   "cat": "marche",
+   "rumor": false
+  },
+  {
+   "id": "ae69b1b4e518e398",
+   "title": "Jensen Huang va-t-il quitter Nvidia une deuxième fois avant fin 2027 ?",
+   "link": "https://www.frandroid.com/marques/nvidia/3356059_jensen-huang-va-t-il-quitter-nvidia-une-deuxieme-fois-avant-fin-2027",
+   "source": "Frandroid",
+   "lang": "fr",
+   "date": "2026-12-07T17:36:04+00:00",
+   "summary": "Deux semaines après avoir retrouvé son poste, Jensen Huang est déjà sous pression. Nvidia a raté la date limite pour publier ses comptes trimestriels aux États-Unis et reconnaît de sérieux problèmes de contrôle en interne, ce qui…",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/jensen-huang-senat-usa-aa.png?resize=1200,675&key=710db515",
+   "cat": "marche",
+   "rumor": false
+  },
+  {
+   "id": "9e2b6ac5bfe92ebe",
+   "title": "Après les écrans double mode, GIGABYTE lance le triple mode, mais pourquoi autant ?",
+   "link": "https://hardwareand.co/actualites/breves/apres-les-ecrans-double-mode-gigabyte-lance-le-triple-mode-mais-pourquoi-autant",
+   "source": "Hardware & Co",
+   "lang": "fr",
+   "date": "2026-12-07T17:33:42+00:00",
+   "summary": "GIGABYTE lance son moniteur G27Q26MT, et ce nom ne vous dira rien, ce qui est normal. Du moins sa spécificité ne se retrouve pas à notre connaissance dedans, à moins que MT signifie Mode Triple ! Sur le papier, yabon ! C'est bien…",
+   "image": "https://hardwareand.co/images/thumb/gigabyte-g27q26mt-face_thumb.webp",
+   "cat": "ecrans",
+   "rumor": false
+  },
   {
    "id": "6437d394c198328d",
    "title": "Le moniteur de jeu OLED Odyssey G8 4K OLED de 32 pouces de Samsung bénéficie désormais d'une réduction incroyable de 400 $ (36 %)",
@@ -112,6 +220,18 @@
    "orig_title": "Solidigm Cancells Plans for US$45 Billion NAND Fab in New York",
    "orig_summary": "Back at the end of October, we reported on news that Solidigm, an SK hynix subsidiary, was planning on investing up to US$45 billion in a new NAND fab in upstate New York. Now news is coming via Reuters that the company has…",
    "tr": true
+  },
+  {
+   "id": "245d50b93e6cd7c1",
+   "title": "Solidigm Cancel Plans for US$45 Billion NAND Fab in New York",
+   "link": "https://www.techpowerup.com/355553/solidigm-cancel-plans-for-ususd-45-billion-nand-fab-in-new-york",
+   "source": "TechPowerUp",
+   "lang": "en",
+   "date": "2026-12-07T15:49:37+00:00",
+   "summary": "Back at the end of October, we reported on news that Solidigm, an SK hynix subsidiary, was planning on investing up to US$45 billion in a new NAND fab in upstate New York. Now news is coming via Reuters that the company has…",
+   "image": "https://www.techpowerup.com/img/yFgyoNV4bIkpXZBc.jpg",
+   "cat": "memoire",
+   "rumor": false
   },
   {
    "id": "cf17f4724965baf9",
@@ -4072,6 +4192,12 @@
   }
  ],
  "videos": [
+  {
+   "id": "SiIsHbsI_oY",
+   "title": "The World's First 4K Monitor Was INSANE",
+   "channel": "Linus Tech Tips",
+   "date": "2026-12-07T17:00:15+00:00"
+  },
   {
    "id": "U_6NJpYxRS8",
    "title": "DF Direct Weekly #293 : Nouveau Halo Studio révélé, fuites de GeForce de nouvelle génération, Matrix Awakens a 5 ans",
