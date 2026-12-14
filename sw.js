@@ -1,7 +1,7 @@
 /* Service worker — News Informatique
    VERSION est réécrite automatiquement par scripts/update_news.py
    à chaque mise à jour du contenu (rafraîchit le cache hors-ligne). */
-const VERSION = '2026-S50-20261213T2238';
+const VERSION = '2026-S51-20261214T2202';
 const CACHE = 'news-info-' + VERSION;
 
 const PRECACHE = [
